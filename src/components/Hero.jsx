@@ -3,7 +3,7 @@ import { Cpu, Wind, Sparkles, Navigation } from 'lucide-react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import './Hero.css';
 
-const Hero = () => {
+const Hero = ({ onOpenResume }) => {
   const revealRef = useScrollReveal();
 
   return (
@@ -38,9 +38,9 @@ const Hero = () => {
           <a href="#projects" className="btn-primary">
             Explore My Work
           </a>
-          <a href="#about" className="btn-secondary glass glass-hover">
-            More About Me
-          </a>
+          <button onClick={onOpenResume} className="btn-secondary glass glass-hover">
+            View Full Resume
+          </button>
         </div>
       </div>
     </section>

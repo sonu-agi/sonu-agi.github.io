@@ -6,12 +6,8 @@ import './About.css';
 
 const About = () => {
   const revealRef = useScrollReveal({ threshold: 0.2 });
-  const skills = [
-    { name: 'Programming: Python, C++, JS, SQL', icon: <Code size={16} /> },
-    { name: 'AI: Machine Learning, CV', icon: <Lightbulb size={16} /> },
-    { name: 'Embedded & IoT: ESP32, Sensors', icon: <Network size={16} /> },
-    { name: 'Web Dev & Backend: Node.js, HTML/CSS', icon: <Code size={16} /> },
-  ];
+
+  const skills = ['Python', 'C++', 'JavaScript', 'SQL', 'Machine Learning', 'Deep Learning', 'Computer Vision', 'TensorFlow', 'PyTorch', 'OpenCV', 'ESP32', 'Arduino', 'IoT', 'Edge AI'];
 
   return (
     <section className="section about-section" id="about" ref={revealRef}>
@@ -19,7 +15,6 @@ const About = () => {
         
         <div className="about-image-wrapper animate-reveal">
           <div className="about-image-bg"></div>
-          {/* Using a placeholder for the portfolio image, styled softly */}
           <div className="about-image-container glass">
             <img 
               src={profileImg}
@@ -30,25 +25,28 @@ const About = () => {
         </div>
 
         <div className="about-content animate-reveal delay-200">
-          <h2 className="text-h2">The Engineer Behind the Magic</h2>
+          <h2 className="text-h2">About Me</h2>
           
           <div className="about-text">
-            <p>
-              I believe that technology shouldn't feel rigid or artificial. Instead, it should flow naturally into our lives like a soft breeze. As an AIoT Engineer, my passion lies in creating systems that are deeply technical yet inherently human and organic.
+            <p className="text-muted">
+              I am a passionate innovator and the Co-Founder of AIVON, where I lead the development of AI-powered wearable safety systems. My journey in tech spans embedded systems, frontend development, and artificial intelligence.
             </p>
-            <p>
-              My journey bridges the worlds of hardware, software, and artificial intelligence. I focus not just on building robust embedded systems, but on infusing them with warmth, empathy, and a touch of magic that makes them feel truly "alive."
+            <p className="text-muted mt-4">
+              I am driven by a desire to build solutions that have a real-world impact, whether it's enhancing rider safety, analyzing sports analytics, or leading a global network of IEEE ambassadors. I am constantly learning and pushing the boundaries of what's possible with AIoT.
             </p>
           </div>
 
-          <div className="about-skills">
-            {skills.map((skill, index) => (
-              <div key={index} className="skill-tag">
-                {skill.icon}
-                <span>{skill.name}</span>
-              </div>
-            ))}
+          <div className="mt-8">
+            <h3 className="text-h3 mb-4" style={{fontSize: '1.2rem', marginBottom: '1rem'}}>Tech Stack & Skills</h3>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+              {skills.map((skill) => (
+                <span key={skill} className="glass" style={{ padding: '0.5rem 1rem', borderRadius: '9999px', fontSize: '0.875rem' }}>
+                  {skill}
+                </span>
+              ))}
+            </div>
           </div>
+
         </div>
 
       </div>

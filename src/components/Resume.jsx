@@ -1,13 +1,29 @@
-import React from 'react';
-import { useScrollReveal } from '../hooks/useScrollReveal';
+import React, { useEffect } from 'react';
+import { X } from 'lucide-react';
 import './Resume.css';
 
-const Resume = () => {
-  const revealRef = useScrollReveal({ threshold: 0.1 });
+const Resume = ({ isOpen, onClose }) => {
+  // Prevent body scroll when modal is open
+  useEffect(() => {
+    if (isOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = 'unset';
+    }
+    return () => {
+      document.body.style.overflow = 'unset';
+    };
+  }, [isOpen]);
+
+  if (!isOpen) return null;
 
   return (
-    <section className="section resume-section" id="resume" ref={revealRef}>
-      <div className="container relative z-10 animate-reveal reveal-child">
+    <div className="resume-modal-overlay" onClick={onClose}>
+      <div className="resume-modal-content" onClick={(e) => e.stopPropagation()}>
+        <button className="resume-modal-close" onClick={onClose} aria-label="Close resume">
+          <X size={24} />
+        </button>
+        
         <div className="resume-container">
           
           <div className="resume-header">
@@ -113,7 +129,7 @@ const Resume = () => {
 
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 
