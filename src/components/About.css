@@ -1,0 +1,135 @@
+.about-section {
+  position: relative;
+  z-index: 5;
+  background: linear-gradient(to bottom, rgba(253, 253, 252, 0), rgba(205, 178, 184, 0.05));
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr 1.2fr;
+    gap: 6rem;
+  }
+}
+
+.about-image-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.about-image-bg {
+  position: absolute;
+  inset: -1.5rem;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+  border-radius: 2rem;
+  opacity: 0.2;
+  transform: rotate(-4deg);
+  transition: all var(--transition-slow);
+  z-index: 0;
+}
+
+.about-image-wrapper:hover .about-image-bg {
+  transform: rotate(0deg) scale(1.02);
+  opacity: 0.3;
+}
+
+.about-image-container {
+  position: relative;
+  z-index: 2;
+  border-radius: 2rem;
+  padding: 0.5rem;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.about-image {
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  border-radius: 1.5rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+  transition: all var(--transition-slow);
+}
+
+.about-image-wrapper:hover .about-image {
+  transform: translateY(-5px);
+}
+
+.about-content h2 {
+  margin-bottom: 2rem;
+  position: relative;
+  display: inline-block;
+  color: var(--color-text);
+}
+
+.about-content h2::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -0.5rem;
+  width: 3rem;
+  height: 3px;
+  background: var(--color-primary);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.about-content:hover h2::after {
+  width: 5rem;
+}
+
+.about-text p {
+  margin-bottom: 1.5rem;
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+.about-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.skill-tag {
+  padding: 0.75rem 1.25rem;
+  border-radius: 9999px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  color: var(--color-text);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+  transition: all var(--transition-smooth);
+}
+
+.skill-tag:hover {
+  background: var(--color-primary);
+  color: white;
+  border-color: var(--color-primary);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(205, 178, 184, 0.3);
+}
+
+.skill-tag svg {
+  color: var(--color-accent);
+  transition: color 0.3s ease;
+}
+
+.skill-tag:hover svg {
+  color: white;
+}
