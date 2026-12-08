@@ -81,30 +81,31 @@ const About = () => {
         </div>
 
         <div className="about-content animate-reveal delay-200">
-          <span className="section-eyebrow">About Me</span>
-          <h2 className="text-h2">Engineering with Purpose</h2>
+          <span className="section-eyebrow">The Plot So Far</span>
+          <h2 className="text-h2">Powered by Curiosity &amp; Mild Chaos</h2>
 
           <div className="about-text">
             <p>
-              I am a third-year B.E. Computer Science &amp; Engineering student (CGPA 8.35/10)
-              based in Chengalpattu, Tamil Nadu, building across <strong>AI/ML</strong>,{' '}
-              <strong>Computer Vision</strong>, <strong>IoT</strong>, and <strong>Web Development</strong>{' '}
-              to turn ideas into practical systems that solve real-world problems.
+              Okay, skipping the stiff corporate bio — I&apos;m Sonal, a third-year CSE student at
+              JIT (holding an <strong>8.35/10 CGPA</strong> while running on sheer curiosity) who
+              genuinely cannot stop turning random &ldquo;wait, what if we built this?&rdquo; thoughts
+              into working <strong>AI/ML</strong>, <strong>Computer Vision</strong>,{' '}
+              <strong>IoT</strong>, and <strong>Web</strong> builds.
             </p>
             <p>
-              Currently, I am a Student Intern at <strong>TANCAM</strong> working with the{' '}
-              <strong>AIVON × TANCAM</strong> initiative in the <strong>3DEXPERIENCE Lab</strong> on
-              POC validation (3D modeling and thermal simulation), Design for Manufacturing (DFM)
-              pilot trials, digital twin telemetry, and predictive AI modules — following internships at{' '}
-              <strong>Madras Institute of Technology (MIT)</strong>,{' '}
-              <strong>Universiti Sains Islam Malaysia (USIM)</strong>, and{' '}
-              <strong>Jeppiaar Institute of Technology</strong>.
+              One week I&apos;m vanishing on webcam with an OpenCV <strong>InvisiCloak</strong> or
+              teaching smart drones to track basketballs with YOLO; the next I&apos;m wiring ESP32
+              sensors into <strong>AIVON ShieldX</strong> smart helmets, winning{' '}
+              <strong>TNWISE &rsquo;26</strong>, and poking at 3D models, thermal simulations, and
+              digital twins in the <strong>TANCAM 3DEXPERIENCE Lab</strong> (after internships at{' '}
+              <strong>MIT</strong>, <strong>USIM Malaysia</strong>, and <strong>JIT</strong>).
             </p>
             <p>
-              In the IEEE and campus community, I serve as Vice-Chair of both the{' '}
-              <strong>JIT IEEE Student Branch</strong> and <strong>JIT IEEE SSIT Student Chapter</strong>,
-              Editor-in-Chief of the <strong>JIT IEEE Monthly Newsletter Editorial Board</strong>,
-              and 2026 Ambassador Co-Lead for <strong>IEEE YESIST12</strong>.
+              Because having free time sounded suspicious, I also ended up co-leading 250+ global
+              ambassadors at <strong>IEEE YESIST12</strong>, Vice-Chairing both{' '}
+              <strong>JIT IEEE SB &amp; SSIT</strong>, editing the{' '}
+              <strong>IEEE Monthly Newsletter</strong>, and coordinating campus clubs — juggling ten
+              things at once and pretending it was all part of a calm master plan.
             </p>
           </div>
 
