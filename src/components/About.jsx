@@ -1,54 +1,111 @@
 import React from 'react';
-import { Lightbulb, Code, Network, Leaf } from 'lucide-react';
+import { GraduationCap, Sparkles } from 'lucide-react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import profileImg from '../assets/Sonal_Profile.png';
 import './About.css';
 
 const About = () => {
-  const revealRef = useScrollReveal({ threshold: 0.2 });
+  const revealRef = useScrollReveal({ threshold: 0.1 });
 
-  const skills = ['Python', 'C++', 'JavaScript', 'SQL', 'Machine Learning', 'Deep Learning', 'Computer Vision', 'TensorFlow', 'PyTorch', 'OpenCV', 'ESP32', 'Arduino', 'IoT', 'Edge AI'];
+  const skillGroups = [
+    {
+      category: 'Programming',
+      items: ['Python', 'C++', 'JavaScript', 'SQL'],
+    },
+    {
+      category: 'AI / ML & Vision',
+      items: ['Machine Learning', 'Deep Learning', 'YOLO', 'OpenCV', 'TensorFlow', 'PyTorch', 'NumPy', 'Data Analysis'],
+    },
+    {
+      category: 'Web Development',
+      items: ['HTML', 'CSS', 'JavaScript', 'React', 'Frontend & Backend', 'Responsive Design', 'Framer'],
+    },
+    {
+      category: 'Databases & IoT',
+      items: ['MySQL', 'MongoDB', 'Firebase', 'ESP32', 'NodeMCU / ESP8266', 'Sensors', 'Node-RED'],
+    },
+    {
+      category: 'Tools & Platforms',
+      items: ['Git & GitHub', 'VS Code', 'Jupyter Notebook', 'Power BI', 'Excel', '3DEXPERIENCE Lab'],
+    },
+  ];
 
   return (
     <section className="section about-section" id="about" ref={revealRef}>
       <div className="container about-grid">
-        
-        <div className="about-image-wrapper animate-reveal">
-          <div className="about-image-bg"></div>
-          <div className="about-image-container glass">
-            <img 
-              src={profileImg}
-              alt="Sonal Agnes S" 
-              className="about-image"
-            />
+        <div className="about-image-column animate-reveal">
+          <div className="about-image-wrapper">
+            <div className="about-image-bg"></div>
+            <div className="about-image-container glass">
+              <img
+                src={profileImg}
+                alt="Sonal Agnes S"
+                className="about-image"
+              />
+            </div>
+          </div>
+
+          <div className="education-card glass mt-8">
+            <div className="education-card-header">
+              <GraduationCap size={20} />
+              <span>Education</span>
+            </div>
+            <h3 className="education-school">Jeppiaar Institute of Technology</h3>
+            <p className="education-degree">B.E. Computer Science &amp; Engineering (2024 – 2028)</p>
+            <div className="education-meta">
+              <span className="education-cgpa">CGPA: 8.35 / 10 (up to 4th Sem)</span>
+              <span>Tamil Nadu, India</span>
+            </div>
           </div>
         </div>
 
         <div className="about-content animate-reveal delay-200">
-          <h2 className="text-h2">About Me</h2>
-          
+          <span className="section-eyebrow">About Me</span>
+          <h2 className="text-h2">Engineering with Purpose</h2>
+
           <div className="about-text">
-            <p className="text-muted">
-              I am a passionate innovator and the Co-Founder of AIVON, where I lead the development of AI-powered wearable safety systems. My journey in tech spans embedded systems, frontend development, and artificial intelligence.
+            <p>
+              I am a third-year B.E. Computer Science &amp; Engineering student (CGPA 8.35/10)
+              based in Chengalpattu, Tamil Nadu, with hands-on internship experience spanning
+              <strong> AI/ML</strong>, <strong>Computer Vision</strong>, <strong>IoT</strong>, and
+              <strong> Web Development</strong>.
             </p>
-            <p className="text-muted mt-4">
-              I am driven by a desire to build solutions that have a real-world impact, whether it's enhancing rider safety, analyzing sports analytics, or leading a global network of IEEE ambassadors. I am constantly learning and pushing the boundaries of what's possible with AIoT.
+            <p>
+              Currently, I serve as a Student Intern at <strong>TANCAM</strong> supporting the
+              <strong> AIVON × TANCAM</strong> initiative inside the 3DEXPERIENCE Lab — working on
+              proof-of-concept validation, thermal simulation, digital twin telemetry, and
+              predictive AI modules following internships at <strong>MIT</strong>, <strong>USIM (Malaysia)</strong>,
+              and <strong>Jeppiaar Institute of Technology</strong>.
+            </p>
+            <p>
+              Beyond engineering labs, I co-lead 250+ global ambassadors at <strong>IEEE YESIST12</strong>,
+              serve as Vice-Chair of the <strong>JIT IEEE SB &amp; SSIT Student Chapter</strong>, and edit
+              the IEEE Monthly Newsletter.
             </p>
           </div>
 
-          <div className="mt-8">
-            <h3 className="text-h3 mb-4" style={{fontSize: '1.2rem', marginBottom: '1rem'}}>Tech Stack & Skills</h3>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-              {skills.map((skill) => (
-                <span key={skill} className="glass" style={{ padding: '0.5rem 1rem', borderRadius: '9999px', fontSize: '0.875rem' }}>
-                  {skill}
-                </span>
+          <div className="skills-wrapper">
+            <div className="skills-heading">
+              <Sparkles size={18} />
+              <h3>Technical Stack</h3>
+            </div>
+
+            <div className="skill-groups">
+              {skillGroups.map((group) => (
+                <div key={group.category} className="skill-group">
+                  <div className="skill-group-label">{group.category}</div>
+                  <div className="skill-pills">
+                    {group.items.map((skill) => (
+                      <span key={skill} className="skill-pill glass">
+                        {skill}
+                      </span>
+                    ))}
+                  </div>
+                </div>
               ))}
             </div>
           </div>
-
         </div>
-
       </div>
     </section>
   );

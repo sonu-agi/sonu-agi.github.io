@@ -1,46 +1,88 @@
 import React from 'react';
-import { Cpu, Wind, Sparkles, Navigation } from 'lucide-react';
+import { Cpu, Wind, Sparkles, Github, Linkedin, ArrowRight } from 'lucide-react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import './Hero.css';
 
 const Hero = ({ onOpenResume }) => {
   const revealRef = useScrollReveal();
 
+  const highlights = [
+    { label: 'B.E. CSE CGPA', value: '8.35 / 10' },
+    { label: 'Current Lab', value: 'TANCAM × AIVON' },
+    { label: 'Innovation Awards', value: "TNWISE '26 & SCIMIT '25" },
+    { label: 'Global Network', value: '250+ IEEE Ambassadors' },
+  ];
+
   return (
     <section className="hero-section" id="home" ref={revealRef}>
-      {/* Soft glowing ambient backgrounds */}
       <div className="hero-bg-accent hero-bg-1"></div>
       <div className="hero-bg-accent hero-bg-2"></div>
       <div className="hero-bg-accent hero-bg-3"></div>
 
-      {/* Floating decorative icons */}
-      <Sparkles size={48} className="floating-icon icon-1" />
-      <Wind size={64} className="floating-icon icon-2" />
-      <Cpu size={80} className="floating-icon icon-3" />
+      <Sparkles size={44} className="floating-icon icon-1" />
+      <Wind size={58} className="floating-icon icon-2" />
+      <Cpu size={74} className="floating-icon icon-3" />
 
       <div className="container hero-content animate-reveal">
-        <div className="hero-badge glass glass-hover animate-float delay-100">
-          <Cpu size={18} />
-          <span>AIoT Engineer</span>
+        <div className="hero-badges-row">
+          <div className="hero-badge glass animate-float delay-100">
+            <Cpu size={16} />
+            <span>AI/ML • Computer Vision • AIoT</span>
+          </div>
+          <div className="hero-status-pill glass">
+            <span className="status-dot"></span>
+            <span>Student Intern @ TANCAM 3DEXPERIENCE Lab</span>
+          </div>
         </div>
-        
+
         <h1 className="text-h1 hero-title">
           Hi, I am <span className="hero-highlight">Sonal Agnes S</span>
         </h1>
-        
+
         <p className="hero-desc text-body">
-          Crafting intelligent, connected systems with a gentle touch. 
-          I bridge the gap between rigorous engineering and human-centric design, 
-          bringing a soft, breathable, and magical essence to the <br/>Artificial Intelligence of Things.
+          Third-year B.E. Computer Science &amp; Engineering student building intelligent,
+          connected systems across <strong>Computer Vision</strong>, <strong>AIoT hardware</strong>,
+          and <strong>full-stack web</strong>. Co-Founder of <strong>AIVON</strong> and
+          Ambassador Co-Lead at <strong>IEEE YESIST12</strong>.
         </p>
-        
+
         <div className="hero-actions">
           <a href="#projects" className="btn-primary">
-            Explore My Work
+            <span>Explore My Work</span>
+            <ArrowRight size={18} />
           </a>
           <button onClick={onOpenResume} className="btn-secondary glass glass-hover">
-            View Full Resume
+            <span>View Full Resume</span>
           </button>
+          <div className="hero-social-pills">
+            <a
+              href="https://github.com/sonu-agi"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-social-pill glass glass-hover"
+              aria-label="GitHub Profile"
+            >
+              <Github size={18} />
+            </a>
+            <a
+              href="https://www.linkedin.com/in/sonal-agnes"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hero-social-pill glass glass-hover"
+              aria-label="LinkedIn Profile"
+            >
+              <Linkedin size={18} />
+            </a>
+          </div>
+        </div>
+
+        <div className="hero-stats-grid">
+          {highlights.map((item) => (
+            <div key={item.label} className="hero-stat-card glass">
+              <div className="hero-stat-value">{item.value}</div>
+              <div className="hero-stat-label">{item.label}</div>
+            </div>
+          ))}
         </div>
       </div>
     </section>

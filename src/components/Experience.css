@@ -1,28 +1,34 @@
 .experience-section {
-  padding-top: 6rem;
-  padding-bottom: 6rem;
+  padding-top: 5.5rem;
+  padding-bottom: 5.5rem;
 }
 
 .timeline {
   position: relative;
-  max-width: 800px;
+  max-width: 900px;
   margin: 0 auto;
-  padding-left: 2rem;
+  padding-left: 2.25rem;
 }
 
 .timeline::before {
   content: '';
   position: absolute;
   left: 0;
-  top: 0;
-  bottom: 0;
+  top: 0.5rem;
+  bottom: 0.5rem;
   width: 2px;
-  background-color: rgba(255, 255, 255, 0.1);
+  background: linear-gradient(
+    to bottom,
+    var(--color-primary),
+    var(--color-secondary),
+    var(--color-accent)
+  );
+  opacity: 0.55;
 }
 
 .timeline-item {
   position: relative;
-  margin-bottom: 3rem;
+  margin-bottom: 2.5rem;
 }
 
 .timeline-item:last-child {
@@ -31,31 +37,55 @@
 
 .timeline-dot {
   position: absolute;
-  left: -2rem;
-  top: 0;
+  left: -2.25rem;
+  top: 0.35rem;
   transform: translateX(-50%);
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: var(--color-bg);
-  border: 2px solid var(--color-primary);
+  background: var(--color-base);
+  border: 2px solid var(--color-primary-deep);
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--color-primary);
+  color: var(--color-primary-deep);
+  box-shadow: 0 4px 14px rgba(205, 178, 184, 0.25);
   z-index: 2;
 }
 
+.timeline-dot.current {
+  border-color: var(--color-accent-deep);
+  color: var(--color-accent-deep);
+}
+
 .timeline-content {
-  padding: 2rem;
+  padding: 1.75rem 2rem;
   border-radius: var(--radius-lg);
 }
 
-.timeline-date {
-  font-size: 0.875rem;
-  color: var(--color-primary);
-  font-weight: 500;
+.timeline-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
   margin-bottom: 0.5rem;
+}
+
+.timeline-date {
+  font-size: 0.85rem;
+  color: var(--color-primary-deep);
+  font-weight: 600;
+}
+
+.timeline-current-badge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  background: rgba(146, 163, 147, 0.22);
+  color: var(--color-accent-deep);
 }
 
 .timeline-role {
@@ -65,47 +95,49 @@
 }
 
 .timeline-company {
-  font-size: 1rem;
+  font-size: 0.98rem;
   color: var(--color-text);
-  margin-bottom: 0.25rem;
-  font-weight: bold;
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 .timeline-location {
-  font-size: 0.875rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
 }
 
 .timeline-description {
   color: var(--color-text-muted);
-  line-height: 1.6;
+  font-size: 0.94rem;
+  line-height: 1.7;
 }
 
 @media (min-width: 768px) {
   .timeline {
     padding-left: 0;
   }
-  
+
   .timeline::before {
     left: 50%;
     transform: translateX(-50%);
   }
-  
+
   .timeline-item {
     width: 50%;
-    padding-right: 3rem;
+    padding-right: 2.75rem;
     margin-left: 0;
   }
-  
+
   .timeline-item:nth-child(even) {
     margin-left: 50%;
     padding-right: 0;
-    padding-left: 3rem;
+    padding-left: 2.75rem;
   }
-  
+
   .timeline-dot {
     left: 100%;
   }
-  
+
   .timeline-item:nth-child(even) .timeline-dot {
     left: 0;
   }

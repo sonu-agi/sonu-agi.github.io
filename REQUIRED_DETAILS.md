@@ -1,23 +1,16 @@
-# Details Required from Sonal Agnes S
+# Portfolio Status & Optional Media Additions (Dec 2026)
 
-We have successfully integrated your resume, profile picture, and updated your social links! 
-To fully finalize the portfolio, please provide the following missing media whenever you have them ready:
+Your portfolio has been updated with your complete profile through **December 2026** (TANCAM 3DEXPERIENCE Lab, AIVON ShieldX, JIT, MIT, USIM, Intel UNNATI, IEEE YESIST12 & JIT IEEE SSIT, TNWISE '26, SCIMIT '25, and certifications).
 
-## 1. Project Demo Videos
-For each of your featured drone projects, we have set up a placeholder for a demo video or cover image. Please provide the media files (e.g., `.mp4`, `.png`, or YouTube links) so we can add them to the project cards:
+## Optional Media You Can Add Anytime
+If you would like to attach real photos or demo videos later, drop them into `public/media/` and let me know:
 
-- **AI Smart Thermal Vest**
-  - Demo/Media: `[Please provide media file or link]`
+1. **Project Demo Videos / Screenshots**
+   - `AIVON ShieldX` (helmet prototype / TANCAM 3DEXPERIENCE thermal simulation visuals)
+   - `AI-Driven Smart Drones – Basketball Analytics` (YOLO detection / tracking clip)
+   - `InvisiCloak` (OpenCV frame replacement demo)
 
-- **AI-Driven Autonomous Delivery Drone**
-  - Demo/Media: `[Please provide media file or link]`
-
-- **Smart Drones for Basketball Analytics**
-  - Demo/Media: `[Please provide media file or link]`
-
-## 2. Event Photos (Optional)
-- You mentioned you might have images and videos of some events you organized, participated in, or won (like IEEE YESIST12 or TNWISE 2026).
-- If you'd like to feature these, please upload the image/video files into the project folder, and I can create a beautiful "Gallery" or "Featured Events" section for them!
-
----
-*Whenever you upload these files to the workspace, just let me know and I will hook them up to the website!*
+2. **Event & Award Photos**
+   - `TNWISE '26` Innovation Award
+   - `SCIMIT '25` Project Expo
+   - `USIM International Technical Bootcamp` & `IEEE YESIST12`

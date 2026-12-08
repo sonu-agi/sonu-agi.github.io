@@ -1,132 +1,198 @@
 import React, { useEffect } from 'react';
-import { X } from 'lucide-react';
+import { X, Printer } from 'lucide-react';
 import './Resume.css';
 
 const Resume = ({ isOpen, onClose }) => {
-  // Prevent body scroll when modal is open
   useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+
     if (isOpen) {
       document.body.style.overflow = 'hidden';
+      window.addEventListener('keydown', handleKeyDown);
     } else {
-      document.body.style.overflow = 'unset';
+      document.body.style.overflow = '';
     }
+
     return () => {
-      document.body.style.overflow = 'unset';
+      document.body.style.overflow = '';
+      window.removeEventListener('keydown', handleKeyDown);
     };
-  }, [isOpen]);
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
   return (
-    <div className="resume-modal-overlay" onClick={onClose}>
+    <div className="resume-modal-overlay" onClick={onClose} role="dialog" aria-modal="true" aria-label="Sonal Agnes S Resume">
+      <button className="resume-modal-close-outer" onClick={onClose} aria-label="Close resume">
+        <X size={22} />
+      </button>
+
       <div className="resume-modal-content" onClick={(e) => e.stopPropagation()}>
-        <button className="resume-modal-close" onClick={onClose} aria-label="Close resume">
-          <X size={24} />
-        </button>
-        
+        <div className="resume-download-wrapper">
+          <button
+            className="resume-download-btn"
+            onClick={() => window.print()}
+            aria-label="Print or Save Resume as PDF"
+          >
+            <Printer size={16} />
+            <span>Print / Save PDF</span>
+          </button>
+        </div>
+
         <div className="resume-container">
-          
           <div className="resume-header">
-            <h2 className="resume-name">Sonal Agnes S</h2>
+            <h2 className="resume-name">SONAL AGNES S</h2>
             <div className="resume-contact-info">
-              sonalagnes.s@gmail.com | +91 96774 13220 | LinkedIn: /in/sonal-agnes | GitHub: /sonu-agi
+              Chengalpattu, Tamil Nadu | +91 9677413220 |{' '}
+              <a href="mailto:sonalagnes.s@gmail.com">sonalagnes.s@gmail.com</a>
+              <br />
+              <a href="https://www.linkedin.com/in/sonal-agnes" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+              </a>{' '}
+              |{' '}
+              <a href="https://github.com/sonu-agi" target="_blank" rel="noopener noreferrer">
+                GitHub
+              </a>{' '}
+              |{' '}
+              <a href="https://sonu-agi.github.io" target="_blank" rel="noopener noreferrer">
+                Portfolio
+              </a>
             </div>
           </div>
 
-          <h3 className="resume-section-title">Work Experience</h3>
-          
-          <div className="resume-item">
-            <div className="resume-item-header">
-              <span className="resume-company">AIVON</span>
-              <span className="resume-location">Chennai, Tamil Nadu, India</span>
-            </div>
-            <div className="resume-item-header">
-              <span className="resume-role">Co-Founder | AI, Product Development & Technical Documentation</span>
-              <span className="resume-date">Jan. 2026 – Present</span>
-            </div>
-            <ul className="resume-list">
-              <li>Co-founded a Udyam-registered AIoT startup developing intelligent wearable safety systems for two-wheeler riders using embedded systems, AI, and IoT technologies.</li>
-              <li>Lead AI model development, backend integration, and technical documentation while collaborating on product strategy, commercialization, and business planning.</li>
-              <li>Developing AI-powered accident detection and cloud communication systems for an intelligent smart helmet platform.</li>
-              <li>Author research papers, patent drafts, technical proposals, and startup documentation supporting innovation programs and funding opportunities.</li>
-              <li>Represent AIVON in 10+ startup pitch sessions and contribute to participation in 15+ innovation competitions.</li>
-            </ul>
-          </div>
-
-          <div className="resume-item">
-            <div className="resume-item-header">
-              <span className="resume-company">IEEE YESIST12</span>
-              <span className="resume-location">Remote</span>
-            </div>
-            <div className="resume-item-header">
-              <span className="resume-role">Ambassador Co-Lead</span>
-              <span className="resume-date">Jan. 2025 – Present</span>
-            </div>
-            <ul className="resume-list">
-              <li>Co-lead engagement initiatives for a global network of 250+ ambassadors across 40+ countries.</li>
-              <li>Coordinate ambassador outreach, collaboration, and student engagement activities.</li>
-              <li>Represent IEEE YESIST12 at innovation events, conferences, and academic institutions.</li>
-            </ul>
-          </div>
-
-          <div className="resume-item">
-            <div className="resume-item-header">
-              <span className="resume-company">Jeppiaar Institute of Technology</span>
-              <span className="resume-location">Chennai, Tamil Nadu, India</span>
-            </div>
-            <div className="resume-item-header">
-              <span className="resume-role">Frontend Web Developer</span>
-              <span className="resume-date">Jan. 2025 – Present</span>
-            </div>
-            <ul className="resume-list">
-              <li>Designed and developed responsive front-end interfaces supporting institutional digital platforms including Transportation Portal and Research Laboratories.</li>
-            </ul>
-          </div>
-
-          <div className="resume-item">
-            <div className="resume-item-header">
-              <span className="resume-company">Universiti Sains Islam Malaysia (USIM)</span>
-              <span className="resume-location">Negeri Sembilan, Malaysia</span>
-            </div>
-            <div className="resume-item-header">
-              <span className="resume-role">Web Development Intern</span>
-              <span className="resume-date">Jul. 2025 – Oct. 2025</span>
-            </div>
-            <ul className="resume-list">
-              <li>Contributed to the Smart Trolley Tracker for Airport Baggage Trolleys at Kuala Lumpur International Airport Terminal 1 through front-end development.</li>
-            </ul>
-          </div>
+          <h3 className="resume-section-title">Summary</h3>
+          <p className="resume-summary-text">
+            Third-year B.E. CSE student (CGPA: 8.35/10) with internship experience in AI/ML, Computer Vision, IoT, and Web Development.
+            Currently a Student Intern at TANCAM supporting the AIVON × TANCAM initiative in the 3DEXPERIENCE Lab,
+            following internships at MIT, USIM, and Jeppiaar Institute of Technology.
+          </p>
 
           <h3 className="resume-section-title">Education</h3>
           <div className="resume-item">
             <div className="resume-item-header">
-              <span className="resume-company">Jeppiaar Institute of Technology</span>
-              <span className="resume-location">Sriperumbudur, Tamil Nadu, India</span>
+              <span className="resume-company">Jeppiaar Institute of Technology, Tamil Nadu</span>
+              <span className="resume-date">2024 – 2028</span>
             </div>
             <div className="resume-item-header">
-              <span className="resume-role">Bachelor of Engineering (B.E.), Computer Science & Engineering | GPA: 8.3/10</span>
-              <span className="resume-date">Expected May 2028</span>
+              <span className="resume-role">B.E. Computer Science &amp; Engineering | CGPA: 8.35/10 (up to 4th Semester)</span>
+            </div>
+          </div>
+
+          <h3 className="resume-section-title">Technical Skills</h3>
+          <div className="resume-skills">
+            <div><strong>Programming:</strong> Python, C++, JavaScript, SQL</div>
+            <div><strong>AI / ML &amp; Data:</strong> Machine Learning, Deep Learning, NumPy, TensorFlow, PyTorch, YOLO, OpenCV, Data Analysis</div>
+            <div><strong>Web Development:</strong> HTML, CSS, JavaScript, Frontend &amp; Backend Development, Responsive Design, Framer</div>
+            <div><strong>Databases &amp; IoT:</strong> MySQL, MongoDB, Firebase, ESP32, NodeMCU/ESP8266, Sensors, Node-RED</div>
+            <div><strong>Tools &amp; Platforms:</strong> Git, GitHub, VS Code, Jupyter Notebook, Power BI, Excel, 3DEXPERIENCE Lab</div>
+            <div><strong>Core Strengths:</strong> Technical Documentation, Research, Problem Solving, Project Coordination</div>
+          </div>
+
+          <h3 className="resume-section-title">Internships &amp; Technical Experience</h3>
+
+          <div className="resume-item">
+            <div className="resume-item-header">
+              <span className="resume-company">Student Intern – Tamil Nadu Centre of Excellence for Advanced Manufacturing (TANCAM)</span>
+              <span className="resume-date">Sep 2026 – Present</span>
             </div>
             <ul className="resume-list">
-              <li>Vice Chair, IEEE Student Branch & IEEE SSIT Student Chapter</li>
-              <li>Student Coordinator, Intel Unnati Data-Centric Laboratory</li>
+              <li>Supporting the AIVON × TANCAM initiative in the 3DEXPERIENCE Lab across POC validation, thermal simulation, and technical review.</li>
+              <li>Contributing to DFM and pilot trials by refining digital twin telemetry, batch tooling tolerances, and predictive AI modules.</li>
             </ul>
           </div>
 
-          <h3 className="resume-section-title">Skills & Certifications</h3>
-          <div className="resume-skills">
-            <strong>Programming:</strong> Python • C++ • JavaScript • SQL<br />
-            <strong>Artificial Intelligence:</strong> Machine Learning • Deep Learning • Computer Vision • TensorFlow • PyTorch • OpenCV • NumPy<br />
-            <strong>Embedded & IoT:</strong> ESP32 • Arduino • Microcontrollers • Sensors • Edge AI<br />
-            <strong>Certifications:</strong> AWS Cloud Practitioner Essentials, Intel Unnati Industrial Training, Machine Learning (Internshala), Fundamentals of Generative AI (GUVI)
+          <div className="resume-item">
+            <div className="resume-item-header">
+              <span className="resume-company">Project Intern – Jeppiaar Institute of Technology</span>
+              <span className="resume-date">Jan 2025 – Dec 2026</span>
+            </div>
+            <ul className="resume-list">
+              <li>Built institutional web portals (transportation and campus information systems) using HTML, CSS, and JavaScript.</li>
+              <li>Supported computer vision and applied engineering projects from design through implementation.</li>
+            </ul>
           </div>
 
-          <h3 className="resume-section-title">Achievements & Extracurriculars</h3>
+          <div className="resume-item">
+            <div className="resume-item-header">
+              <span className="resume-company">Internet of Things (IoT) Intern – Madras Institute of Technology (MIT)</span>
+              <span className="resume-date">Jun 2026</span>
+            </div>
+            <ul className="resume-list">
+              <li>Completed a technical internship in IoT architecture, embedded systems, sensor integration, and edge computing.</li>
+            </ul>
+          </div>
+
+          <div className="resume-item">
+            <div className="resume-item-header">
+              <span className="resume-company">Web Developer Intern &amp; Technical Bootcamp – Universiti Sains Islam Malaysia (USIM)</span>
+              <span className="resume-date">2025</span>
+            </div>
+            <ul className="resume-list">
+              <li>Built responsive web experiences using Framer and modern web workflows during a 4-month hybrid internship (Jul – Oct 2025).</li>
+              <li>Completed International Technical Bootcamp (2025) labs in AI/ML, Robotics, IoT, and Data Science using NodeMCU/ESP8266, Node-RED, TensorFlow Playground, Google AI Studio, and Power BI.</li>
+            </ul>
+          </div>
+
+          <div className="resume-item">
+            <div className="resume-item-header">
+              <span className="resume-company">AI / ML Industrial Training – Intel UNNATI</span>
+            </div>
+            <ul className="resume-list">
+              <li>Completed technical training in Artificial Intelligence, Machine Learning, Deep Learning, and data-centric problem solving.</li>
+            </ul>
+          </div>
+
+          <h3 className="resume-section-title">Selected Projects</h3>
+
+          <div className="resume-item">
+            <div className="resume-item-header">
+              <span className="resume-company">AI-Driven Smart Drones – Basketball Analytics</span>
+              <span className="resume-date">Python | YOLO | OpenCV</span>
+            </div>
+            <ul className="resume-list">
+              <li>Built a computer vision pipeline to detect players and the ball from recorded footage and live feeds; prepared datasets, fine-tuned a pretrained YOLO model, and tuned inference parameters for event analysis.</li>
+            </ul>
+          </div>
+
+          <div className="resume-item">
+            <div className="resume-item-header">
+              <span className="resume-company">AIVON ShieldX – AIoT Smart Helmet</span>
+              <span className="resume-date">Python | ESP32 | Sensors | Firebase</span>
+            </div>
+            <ul className="resume-list">
+              <li>Contributed to a sensor-based accident-detection and emergency-response smart helmet, covering hardware prototyping, sensor integration, testing, debugging, and application-side data handling.</li>
+            </ul>
+          </div>
+
+          <div className="resume-item">
+            <div className="resume-item-header">
+              <span className="resume-company">InvisiCloak – Real-Time Computer Vision Effect</span>
+              <span className="resume-date">Python | OpenCV</span>
+            </div>
+            <ul className="resume-list">
+              <li>Implemented a real-time image-processing effect using background capture, target-color segmentation, and frame replacement.</li>
+            </ul>
+          </div>
+
+          <h3 className="resume-section-title">Achievements</h3>
           <ul className="resume-list">
-            <li><strong>Achievements:</strong> Winner – TNWISE 2026 (₹10,000 Innovation Award), Selected for International Technical Bootcamp at USIM.</li>
-            <li><strong>Activities:</strong> Bharatanatyam, Event Hosting & Public Speaking, Technical Writing, Startup Pitching, Origami.</li>
+            <li><strong>Special Prize / 4th Place – TNWISE ’26:</strong> Awarded Rs. 10,000 Innovation Award for <em>AIVON ShieldX</em>.</li>
+            <li><strong>3rd Place – SCIMIT ’25 Project Expo:</strong> Awarded for <em>AI-Driven Basketball Analytics</em> using Computer Vision.</li>
+            <li><strong>Selected Participant – International Technical Bootcamp (2025):</strong> Universiti Sains Islam Malaysia (USIM).</li>
           </ul>
 
+          <h3 className="resume-section-title">Leadership &amp; Involvement</h3>
+          <div className="resume-skills">
+            <div><strong>Vice-Chair:</strong> IEEE SB, IEEE SSIT Student Chapter, JIT | <strong>Ambassador Co-Lead:</strong> IEEE YESIST12 (2026)</div>
+            <div><strong>Editor-in-Chief:</strong> IEEE Monthly Newsletter Editorial Board | <strong>Student Coordinator:</strong> Intel Unnati Lab, Coding &amp; Linguabridge Clubs</div>
+          </div>
+
+          <h3 className="resume-section-title">Certifications &amp; Training</h3>
+          <p className="resume-summary-text">
+            AWS Cloud Practitioner Essentials | Microsoft: Introduction to Programming Using Python | Machine Learning Training (Internshala) | Python for Data Analytics (JIT) | Data Analysis Using Excel &amp; Encryption Basics
+          </p>
         </div>
       </div>
     </div>
