@@ -167,6 +167,13 @@ a.contact-link-item:hover .contact-icon-wrapper {
   min-height: 120px;
 }
 
+.hcaptcha-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  overflow-x: auto;
+  padding: 0.15rem 0;
+}
+
 .contact-status {
   padding: 0.85rem 1rem;
   border-radius: 0.85rem;

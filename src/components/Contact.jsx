@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
+import HCaptcha from '@hcaptcha/react-hcaptcha';
 import {
   Mail,
   MapPin,
@@ -16,10 +17,15 @@ import './Contact.css';
 const Contact = () => {
   const revealRef = useScrollReveal({ threshold: 0.12 });
   const [status, setStatus] = useState('');
+  const [errorMessage, setErrorMessage] = useState('');
   const [copied, setCopied] = useState(false);
+  const [captchaToken, setCaptchaToken] = useState(null);
+  const captchaRef = useRef(null);
 
   const contactEmail = import.meta.env.VITE_CONTACT_EMAIL || 'sonalagnes.s@gmail.com';
   const web3FormsKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
+  const hCaptchaSiteKey =
+    import.meta.env.VITE_HCAPTCHA_SITEKEY || '50b2fe65-b00b-4b9e-ad62-3ba471098be2';
 
   const handleCopyEmail = async () => {
     try {
@@ -47,8 +53,15 @@ const Contact = () => {
       return;
     }
 
+    if (!captchaToken) {
+      setStatus('captcha-missing');
+      return;
+    }
+
     setStatus('sending');
-    formData.append('access_key', web3FormsKey);
+    setErrorMessage('');
+    formData.set('access_key', web3FormsKey);
+    formData.set('h-captcha-response', captchaToken);
 
     try {
       const response = await fetch('https://api.web3forms.com/submit', {
@@ -60,12 +73,20 @@ const Contact = () => {
       if (data.success) {
         setStatus('success');
         form.reset();
+        captchaRef.current?.resetCaptcha();
+        setCaptchaToken(null);
         setTimeout(() => setStatus(''), 5000);
       } else {
+        setErrorMessage(data.message || '');
         setStatus('error');
+        captchaRef.current?.resetCaptcha();
+        setCaptchaToken(null);
       }
     } catch {
+      setErrorMessage('');
       setStatus('error');
+      captchaRef.current?.resetCaptcha();
+      setCaptchaToken(null);
     }
   };
 
@@ -190,10 +211,32 @@ const Contact = () => {
                   ></textarea>
                 </div>
 
+                {web3FormsKey && (
+                  <div className="hcaptcha-wrapper">
+                    <HCaptcha
+                      sitekey={hCaptchaSiteKey}
+                      reCaptchaCompat={false}
+                      onVerify={(token) => {
+                        setCaptchaToken(token);
+                        if (status === 'captcha-missing') setStatus('');
+                      }}
+                      onExpire={() => setCaptchaToken(null)}
+                      onError={() => setCaptchaToken(null)}
+                      ref={captchaRef}
+                    />
+                  </div>
+                )}
+
                 <button type="submit" className="btn-primary w-full" disabled={status === 'sending'}>
                   {status === 'sending' ? 'Sending...' : 'Send Message'}
                 </button>
 
+                {status === 'captcha-missing' && (
+                  <div className="contact-status contact-status-error">
+                    <AlertCircle size={18} />
+                    <span>Please complete the hCaptcha check before sending.</span>
+                  </div>
+                )}
                 {status === 'success' && (
                   <div className="contact-status contact-status-success">
                     <CheckCircle size={18} />
@@ -210,7 +253,8 @@ const Contact = () => {
                   <div className="contact-status contact-status-error">
                     <AlertCircle size={18} />
                     <span>
-                      Could not submit via form — please email{' '}
+                      {errorMessage ? `${errorMessage} — ` : 'Could not submit via form — '}
+                      please email{' '}
                       <a href={`mailto:${contactEmail}`} style={{ textDecoration: 'underline' }}>
                         {contactEmail}
                       </a>
