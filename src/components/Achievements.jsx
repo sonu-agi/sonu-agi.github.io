@@ -9,12 +9,13 @@ const Achievements = () => {
   const awards = [
     {
       title: "Special Prize / 4th Place – TNWISE '26",
-      detail: 'Awarded Rs. 10,000 Innovation Award for AIVON ShieldX.',
+      detail:
+        'Awarded Rs. 10,000 Innovation Award with Team AIVON for AIVON ShieldX – AIoT Smart Helmet (hosted by TANCAM — TIDCO & Dassault Systèmes, at Rajalakshmi Engineering College).',
       year: '2026',
     },
     {
       title: "3rd Place – SCIMIT '25 Project Expo",
-      detail: 'Awarded for AI-Driven Basketball Analytics using Computer Vision.',
+      detail: 'Awarded for AI-Driven Basketball Analytics using Computer Vision (Python, YOLO, OpenCV).',
       year: '2025',
     },
     {
@@ -26,34 +27,45 @@ const Achievements = () => {
 
   const leadership = [
     {
-      role: 'Vice-Chair',
-      org: 'IEEE SB & IEEE SSIT Student Chapter, JIT',
-      detail: 'Driving chapter technical programs, industry-academia sessions, and social-implications initiatives.',
+      role: 'Vice-Chair, JIT IEEE Student Branch (SB)',
+      org: 'IEEE · Jan 2026 – Present',
+      detail: 'Supporting technical events, student workshops, and engineering community initiatives at Jeppiaar Institute of Technology.',
+    },
+    {
+      role: 'Vice-Chair, JIT IEEE SSIT Student Chapter',
+      org: 'IEEE · Aug 2025 – Present',
+      detail: 'Co-leading student chapter initiatives, technical sessions, and IEEE Society on Social Implications of Technology (SSIT) activities.',
+    },
+    {
+      role: 'Editor-in-Chief, JIT IEEE Monthly Newsletter Editorial Board',
+      org: 'IEEE · Oct 2025 – Present',
+      detail: 'Leading editorial planning, content curation, and monthly newsletter publishing for the IEEE student community.',
     },
     {
       role: 'Ambassador Co-Lead',
-      org: 'IEEE YESIST12 (2025 – 2026)',
-      detail: 'Co-leading engagement across a global network of 250+ ambassadors in 40+ countries.',
+      org: 'IEEE YESIST12 · Jan 2026 – Nov 2026',
+      detail: 'Coordinated student outreach, campus engagement, and global participation across 250+ ambassadors in 40+ countries.',
     },
     {
-      role: 'Editor-in-Chief',
-      org: 'IEEE Monthly Newsletter Editorial Board',
-      detail: 'Leading editorial curation, technical writing, and monthly IEEE community publications.',
+      role: 'Student Coordinator, Linguabridge Club',
+      org: 'Jeppiaar Institute of Technology · Nov 2025 – Present',
+      detail: 'Coordinating Linguabridge Club sessions, student communication activities, and campus community engagement.',
     },
     {
-      role: 'Student Coordinator',
-      org: 'Intel Unnati Lab, Coding & Linguabridge Clubs',
-      detail: 'Coordinating hands-on data-centric AI labs, coding initiatives, and peer learning communities.',
+      role: 'Student Coordinator, Intel Unnati Data-Centric Lab',
+      org: 'Jeppiaar Institute of Technology · Sep 2024 – Jun 2025',
+      detail: 'Coordinated student activities, peer learning, and AI/data-centric lab initiatives.',
     },
   ];
 
   const certifications = [
-    'AWS Cloud Practitioner Essentials',
-    'Microsoft: Introduction to Programming Using Python',
-    'Machine Learning Training (Internshala)',
-    'Python for Data Analytics (JIT)',
+    'AWS Cloud Practitioner Essentials — Amazon Web Services (AWS)',
+    'Introduction to Programming Using Python — Microsoft',
+    'Intel Unnati AI/ML Industrial Training — Intel',
+    'Machine Learning — Internshala Trainings (Dec 2024)',
+    'Python for Data Analytics — Jeppiaar Institute of Technology (Oct 2024)',
+    'SAWIT.AI Learnathon — HCL GUVI (Oct 2024)',
     'Data Analysis Using Excel & Encryption Basics',
-    'AI / ML Industrial Training (Intel UNNATI)',
   ];
 
   return (
@@ -63,7 +75,7 @@ const Achievements = () => {
           <span className="section-eyebrow">Recognition &amp; Community</span>
           <h2 className="text-h2">Achievements, Leadership &amp; Credentials</h2>
           <p className="text-subtitle max-w-2xl mx-auto">
-            Competitions won, IEEE leadership boards served, and technical certifications completed through Dec 2026.
+            Competitions won, IEEE &amp; campus leadership boards served, and verified technical certifications.
           </p>
         </div>
 
@@ -93,11 +105,11 @@ const Achievements = () => {
               <div className="recognition-icon blue">
                 <Users size={20} />
               </div>
-              <h3>Leadership &amp; Involvement</h3>
+              <h3>Volunteering &amp; Leadership</h3>
             </div>
             <div className="recognition-list">
               {leadership.map((item) => (
-                <div key={item.role + item.org} className="recognition-item">
+                <div key={item.role} className="recognition-item">
                   <div className="recognition-item-top">
                     <h4>{item.role}</h4>
                   </div>
@@ -112,7 +124,7 @@ const Achievements = () => {
         <div className="certifications-panel glass animate-reveal reveal-child mt-8">
           <div className="certifications-header">
             <BadgeCheck size={20} />
-            <h3>Certifications &amp; Training</h3>
+            <h3>Licenses, Certifications &amp; Training</h3>
           </div>
           <div className="certifications-pills">
             {certifications.map((cert) => (

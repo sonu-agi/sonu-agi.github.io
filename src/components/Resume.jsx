@@ -73,10 +73,10 @@ const Resume = ({ isOpen, onClose }) => {
           <div className="resume-item">
             <div className="resume-item-header">
               <span className="resume-company">Jeppiaar Institute of Technology, Tamil Nadu</span>
-              <span className="resume-date">2024 – 2028</span>
+              <span className="resume-date">2024 – Jul 2028</span>
             </div>
             <div className="resume-item-header">
-              <span className="resume-role">B.E. Computer Science &amp; Engineering | CGPA: 8.35/10 (up to 4th Semester)</span>
+              <span className="resume-role">B.E. Computer Science &amp; Engineering | CGPA: 8.35/10 (up to 5th Semester)</span>
             </div>
           </div>
 
@@ -191,7 +191,12 @@ const Resume = ({ isOpen, onClose }) => {
 
           <h3 className="resume-section-title">Certifications &amp; Training</h3>
           <p className="resume-summary-text">
-            AWS Cloud Practitioner Essentials | Microsoft: Introduction to Programming Using Python | Machine Learning Training (Internshala) | Python for Data Analytics (JIT) | Data Analysis Using Excel &amp; Encryption Basics
+            AWS Cloud Practitioner Essentials (AWS) | Introduction to Programming Using Python (Microsoft) | Intel Unnati AI/ML Industrial Training (Intel) | Machine Learning (Internshala Trainings) | Python for Data Analytics (JIT) | SAWIT.AI Learnathon (HCL GUVI) | Data Analysis Using Excel &amp; Encryption Basics
+          </p>
+
+          <h3 className="resume-section-title">Languages</h3>
+          <p className="resume-summary-text">
+            English | Tamil (Native / Bilingual) | Telugu (Native / Bilingual)
           </p>
         </div>
       </div>

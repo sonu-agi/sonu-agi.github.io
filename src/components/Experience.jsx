@@ -10,67 +10,66 @@ const Experience = () => {
     {
       role: 'Student Intern',
       company: 'Tamil Nadu Centre of Excellence for Advanced Manufacturing (TANCAM)',
-      location: 'Chennai, Tamil Nadu',
+      location: 'Guindy, Tamil Nadu, India · Hybrid',
       date: 'Sep 2026 – Present',
       description:
-        'Supporting the AIVON × TANCAM initiative in the 3DEXPERIENCE Lab across POC validation, thermal simulation, and technical review. Contributing to DFM and pilot trials by refining digital twin telemetry, batch tooling tolerances, and predictive AI modules.',
+        'Supporting the AIVON × TANCAM initiative in the 3DEXPERIENCE Lab across POC validation (3D modeling, thermal simulation, and technical review). Assisting with Design for Manufacturing (DFM) and pilot trials by refining digital twin telemetry, batch tooling tolerances, and predictive AI modules.',
       icon: <FlaskConical size={18} />,
       current: true,
     },
     {
       role: 'Co-Founder',
-      company: 'AIVON',
+      company: 'AIVON SOLUTIONS (AIVON ShieldX)',
       location: 'Chennai, India',
       date: 'Jan 2026 – Present',
       description:
-        'Co-founded an Udyam-registered AIoT venture engineering AIVON ShieldX, a sensor-based accident-detection and emergency-response smart helmet for two-wheeler riders.',
+        'Co-founded AIVON (Udyam-registered AIoT venture), engineering AIVON ShieldX — a sensor-based accident-detection and emergency-response smart helmet for two-wheeler riders that won the TNWISE ’26 Special Prize / 4th Place (Rs. 10,000 Innovation Award).',
       icon: <Activity size={18} />,
       current: true,
     },
     {
       role: 'Project Intern',
       company: 'Jeppiaar Institute of Technology',
-      location: 'Chennai, Tamil Nadu',
+      location: 'Chennai, Tamil Nadu, India · On-site',
       date: 'Jan 2025 – Dec 2026',
       description:
-        'Built institutional web portals (transportation and campus information systems) using HTML, CSS, and JavaScript, and supported computer vision and applied engineering projects from design through implementation.',
+        'Contributed to institutional web applications and portals (transportation and campus information systems) using HTML, CSS, and JavaScript, and built computer vision and applied engineering projects from design through implementation.',
       icon: <Monitor size={18} />,
     },
     {
       role: 'Internet of Things (IoT) Intern',
       company: 'Madras Institute of Technology (MIT)',
-      location: 'Chennai, Tamil Nadu',
+      location: 'Chennai, Tamil Nadu, India · Hybrid',
       date: 'Jun 2026',
       description:
-        'Completed a technical internship in IoT architecture, embedded systems, sensor integration, and edge computing.',
+        'Completed a hands-on technical internship covering IoT architecture, embedded systems, sensor integration, edge computing, and connected-device applications.',
       icon: <Cpu size={18} />,
     },
     {
       role: 'Web Developer Intern & Technical Bootcamp',
       company: 'Universiti Sains Islam Malaysia (USIM)',
-      location: 'Hybrid / Malaysia',
+      location: 'Hybrid',
       date: 'Jul 2025 – Oct 2025',
       description:
-        'Built responsive web experiences using Framer and modern web workflows during a 4-month hybrid internship, and completed International Technical Bootcamp labs in AI/ML, Robotics, IoT, and Data Science (NodeMCU/ESP8266, Node-RED, TensorFlow Playground, Google AI Studio, Power BI).',
+        'Built responsive web pages and UI/UX workflows using Framer during a 4-month hybrid internship, and completed USIM’s International Technical Bootcamp (2025) in AI/ML, Robotics, IoT, and Data Science (NodeMCU/ESP8266, Node-RED, TensorFlow Playground, Google AI Studio, Power BI).',
       icon: <Code size={18} />,
     },
     {
       role: 'Ambassador Co-Lead',
       company: 'IEEE YESIST12',
       location: 'Remote / Global',
-      date: 'Jan 2025 – Present',
+      date: 'Jan 2026 – Nov 2026',
       description:
-        'Co-leading global engagement initiatives for a network of 250+ ambassadors across 40+ countries promoting sustainable technology.',
+        'Coordinated student outreach, campus engagement, and global participation across a network of 250+ ambassadors in 40+ countries for IEEE YESIST12 2026.',
       icon: <Briefcase size={18} />,
-      current: true,
     },
     {
       role: 'AI / ML Industrial Training & Student Coordinator',
-      company: 'Intel UNNATI Data-Centric Lab',
+      company: 'Intel UNNATI Data-Centric Lab (JIT)',
       location: 'Chennai, India',
-      date: '2024 – 2025',
+      date: 'Sep 2024 – Jun 2025',
       description:
-        'Completed technical training in Artificial Intelligence, Machine Learning, Deep Learning, and data-centric problem solving while coordinating student lab initiatives.',
+        'Completed technical training in Artificial Intelligence, Machine Learning, Deep Learning, and data-centric problem solving while coordinating peer learning and lab initiatives.',
       icon: <GraduationCap size={18} />,
     },
   ];

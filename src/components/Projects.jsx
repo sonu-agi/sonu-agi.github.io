@@ -42,12 +42,12 @@ const Projects = () => {
       accent: 'rose',
       icon: Shield,
       summary:
-        'Sensor-based accident-detection and emergency-response smart helmet engineered for two-wheeler rider safety, now undergoing POC validation & thermal simulation in the AIVON × TANCAM 3DEXPERIENCE Lab.',
+        'Sensor-based accident-detection and emergency-response smart helmet engineered with Team AIVON. Awarded Special Prize / 4th Place (Rs. 10,000) at TNWISE ’26 (hosted by TANCAM — TIDCO & Dassault Systèmes) and advancing through 3DEXPERIENCE Lab POC validation.',
       tags: ['Python', 'ESP32', 'Sensors', 'Firebase', '3DEXPERIENCE'],
       highlights: [
-        'Co-founded AIVON (Udyam-registered AIoT venture) and led AI model development, technical documentation, and application-side data handling.',
-        'Covered hardware prototyping, sensor integration, impact/telemetry testing, debugging, and Firebase real-time emergency dispatch.',
-        'Supporting AIVON × TANCAM pilot trials with thermal simulation, digital twin telemetry, and batch tooling tolerances.',
+        'Contributed to hardware prototyping, ESP32 sensor integration, testing, debugging, and sensor-to-application data handling with Python and Firebase.',
+        'Secured Special Prize / 4th Place and Rs. 10,000 Innovation Award with Team AIVON at TNWISE ’26 (Rajalakshmi Engineering College, hosted by TANCAM).',
+        'Supporting AIVON × TANCAM pilot trials with 3D modeling, thermal simulation, digital twin telemetry, and batch tooling tolerances.',
       ],
       githubUrl: 'https://github.com/sonu-agi',
     },
@@ -86,16 +86,16 @@ const Projects = () => {
     },
     {
       id: 'jit-portals',
-      title: 'Institutional Web Portals (Transport & Campus Info)',
+      title: 'Institutional Web Applications & Portals',
       category: 'Web & Systems',
       badge: 'JIT Production Web',
       accent: 'blue',
       icon: Globe,
       summary:
-        'Institutional transportation and campus information web portals engineered during the Jeppiaar Institute of Technology project internship.',
+        'Institutional transportation and campus information web applications and portals engineered during the Jeppiaar Institute of Technology project internship.',
       tags: ['HTML', 'CSS', 'JavaScript', 'Responsive UI'],
       highlights: [
-        'Built responsive institutional web portals for campus transport routing and student information workflows.',
+        'Developed institutional web applications and portals, including transportation-related and campus information systems, using HTML, CSS, and JavaScript.',
         'Supported end-to-end delivery from UI design through testing and deployment.',
       ],
       githubUrl: 'https://github.com/sonu-agi',

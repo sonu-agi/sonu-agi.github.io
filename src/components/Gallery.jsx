@@ -35,15 +35,15 @@ const Gallery = ({ onBackHome }) => {
       accent: 'rose',
       icon: FlaskConical,
       description:
-        'Advancing AIVON ShieldX from prototype to manufacturing pilot inside the TANCAM 3DEXPERIENCE Lab.',
+        'Advancing AIVON ShieldX through 3D modeling, thermal simulation, and DFM pilot trials inside the TANCAM 3DEXPERIENCE Lab.',
       details:
-        'As a Student Intern at the Tamil Nadu Centre of Excellence for Advanced Manufacturing (TANCAM), I support the AIVON × TANCAM initiative across proof-of-concept validation, thermal simulation, and technical review.',
+        'As a Student Intern at the Tamil Nadu Centre of Excellence for Advanced Manufacturing (TANCAM) in Guindy, I support the AIVON × TANCAM initiative across POC validation (3D modeling, thermal simulation, and technical review).',
       highlights: [
-        'Refining digital twin telemetry and batch tooling tolerances for Design for Manufacturing (DFM).',
-        'Developing and tuning predictive AI modules for real-time helmet sensor streams.',
-        'Bridging startup R&D at AIVON with industrial simulation workflows in the 3DEXPERIENCE Lab.',
+        'Refining digital twin telemetry and batch tooling tolerances for Design for Manufacturing (DFM) and pilot trials.',
+        'Developing and tuning upcoming predictive AI modules for real-time helmet sensor streams.',
+        'Bridging startup R&D at AIVON SOLUTIONS with industrial simulation workflows in the 3DEXPERIENCE Lab.',
       ],
-      tags: ['3DEXPERIENCE Lab', 'Thermal Simulation', 'Digital Twin', 'Predictive AI'],
+      tags: ['3DEXPERIENCE Lab', '3D Modeling', 'Thermal Simulation', 'Digital Twin'],
     },
     {
       id: 'tnwise-2026',
@@ -53,33 +53,33 @@ const Gallery = ({ onBackHome }) => {
       accent: 'blue',
       icon: Trophy,
       description:
-        'Special Prize / 4th Place and Rs. 10,000 Innovation Award recognizing AIVON ShieldX.',
+        'Special Prize / 4th Place and Rs. 10,000 Innovation Award with Team AIVON for AIVON ShieldX.',
       details:
-        'AIVON ShieldX was recognized at TNWISE ’26 with a Special Prize / 4th Place and a Rs. 10,000 Innovation Award for addressing two-wheeler road safety through an integrated AIoT smart helmet.',
+        'Team AIVON secured 4th Place / Special Prize and a Rs. 10,000 Innovation Award at TNWISE ’26 (hosted by TANCAM — a joint initiative by TIDCO and Dassault Systèmes — at Rajalakshmi Engineering College) for AIVON ShieldX, an AIoT smart helmet for real-time accident detection and emergency response.',
       highlights: [
-        'Hardware prototyping and sensor integration with ESP32 for accident detection.',
-        'Real-time emergency-response telemetry and application-side data handling via Firebase.',
-        'Validated real-world usability for emergency alerting and rider safety.',
+        'Contributed to hardware prototyping, ESP32 sensor integration, testing, and debugging.',
+        'Built sensor-to-application data handling with Python and Firebase for real-time emergency dispatch.',
+        'Recognized among top engineering innovations for two-wheeler road safety.',
       ],
-      tags: ['AIVON ShieldX', 'ESP32', 'Firebase', 'Innovation Award'],
+      tags: ['AIVON ShieldX', 'ESP32', 'Firebase', 'TNWISE ’26'],
     },
     {
       id: 'ieee-leadership',
-      title: 'IEEE YESIST12 & JIT IEEE SSIT Leadership',
+      title: 'IEEE YESIST12, JIT IEEE SB & SSIT Leadership',
       category: 'Global & IEEE',
-      date: '2025 – 2026',
+      date: 'Aug 2025 – Present',
       accent: 'sage',
       icon: Globe2,
       description:
-        'Co-leading 250+ global ambassadors across 40+ countries while serving as Vice-Chair and Editor-in-Chief.',
+        'Serving as Vice-Chair (JIT IEEE SB & SSIT), Editor-in-Chief (Monthly Newsletter), and IEEE YESIST12 2026 Ambassador Co-Lead.',
       details:
-        'Active technical leadership across IEEE communities: Ambassador Co-Lead for IEEE YESIST12 (2026), Vice-Chair of the IEEE SB & IEEE SSIT Student Chapter at JIT, and Editor-in-Chief of the IEEE Monthly Newsletter Editorial Board.',
+        'Active technical leadership across IEEE and campus communities: Vice-Chair of JIT IEEE SSIT Student Chapter (Aug 2025 – Present), Vice-Chair of JIT IEEE Student Branch (Jan 2026 – Present), Editor-in-Chief of the JIT IEEE Monthly Newsletter Editorial Board (Oct 2025 – Present), and Ambassador Co-Lead for IEEE YESIST12 (Jan – Nov 2026).',
       highlights: [
-        'Mentoring and coordinating engagement across 250+ IEEE YESIST12 ambassadors in 40+ countries.',
-        'Driving campus technical sessions and social-implications engineering programs at JIT IEEE SSIT.',
-        'Curating and editing monthly IEEE technical newsletters and community spotlights.',
+        'Coordinated student outreach and global engagement for IEEE YESIST12 2026 across 250+ ambassadors in 40+ countries.',
+        'Co-leading technical sessions, student workshops, and IEEE SSIT community initiatives at JIT.',
+        'Leading editorial planning, content curation, and monthly newsletter publishing, alongside Linguabridge & Intel Unnati coordination.',
       ],
-      tags: ['IEEE YESIST12', 'IEEE SSIT', 'Global Leadership', 'Editorial'],
+      tags: ['IEEE YESIST12', 'JIT IEEE SB & SSIT', 'Editor-in-Chief', 'Linguabridge'],
     },
     {
       id: 'scimit-25',

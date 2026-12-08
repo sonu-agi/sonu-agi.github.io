@@ -113,6 +113,29 @@
   color: var(--color-accent-deep);
 }
 
+.languages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.language-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.language-name {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.language-level {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
 .about-content h2 {
   margin-bottom: 1.5rem;
   position: relative;
