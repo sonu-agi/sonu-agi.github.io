@@ -191,7 +191,7 @@ const Resume = ({ isOpen, onClose }) => {
 
           <h3 className="resume-section-title">Certifications &amp; Training</h3>
           <p className="resume-summary-text">
-            AWS Cloud Practitioner Essentials (AWS) | Introduction to Programming Using Python (Microsoft) | Intel Unnati AI/ML Industrial Training (Intel) | Machine Learning (Internshala Trainings) | Python for Data Analytics (JIT) | SAWIT.AI Learnathon (HCL GUVI) | Data Analysis Using Excel &amp; Encryption Basics
+            ISRO START (Space Science &amp; Tech, 19.5 hrs) | Ignite India Certified Practice Venture (Wadhwani, 42 hrs) | AWS Cloud Practitioner Essentials (AWS) | Introduction to Programming Using Python (Microsoft) | LangChain Document Retriever &amp; Newsletter AI Agent (Analytics Vidhya) | SMARTX BotCraft AI Assistant (IEEE) | N8N MasterClass | Intel Unnati AI/ML | Machine Learning (Internshala) | Python for Data Analytics (JIT) | SAWIT.AI Learnathon (HCL GUVI) | Power BI &amp; Encryption Basics
           </p>
 
           <h3 className="resume-section-title">Languages</h3>

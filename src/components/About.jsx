@@ -1,11 +1,25 @@
-import React from 'react';
-import { GraduationCap, Sparkles, Languages } from 'lucide-react';
+import React, { useState } from 'react';
+import { GraduationCap, Sparkles, Languages, Shuffle } from 'lucide-react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import profileImg from '../assets/Sonal_Profile.png';
 import './About.css';
 
 const About = () => {
   const revealRef = useScrollReveal({ threshold: 0.1 });
+  const [questIndex, setQuestIndex] = useState(0);
+
+  const sideQuests = [
+    'Squinting at 3D thermal simulations & digital twins for AIVON ShieldX inside TANCAM.',
+    'Teaching a YOLO model to track basketballs faster than I can dribble one.',
+    'Testing whether ESP32 + Firebase still talks after three consecutive hardware rewires.',
+    'Coordinating 250+ IEEE YESIST12 ambassadors across 40+ countries & plotting outreach campaigns.',
+    'Editing the JIT IEEE Monthly Newsletter while pretending my sleep schedule is normal.',
+    'Making myself vanish on camera with OpenCV HSV color masks just because I can.',
+  ];
+
+  const rollQuest = () => {
+    setQuestIndex((prev) => (prev + 1) % sideQuests.length);
+  };
 
   const skillGroups = [
     {
@@ -107,6 +121,17 @@ const About = () => {
               <strong>IEEE Monthly Newsletter</strong>, and coordinating campus clubs — juggling ten
               things at once and pretending it was all part of a calm master plan.
             </p>
+          </div>
+
+          <div className="side-quest-box glass">
+            <div className="side-quest-top">
+              <span className="side-quest-label">Current Side-Quest Roulette</span>
+              <button type="button" className="side-quest-btn" onClick={rollQuest}>
+                <Shuffle size={14} />
+                <span>Roll Chaos</span>
+              </button>
+            </div>
+            <p className="side-quest-text">{sideQuests[questIndex]}</p>
           </div>
 
           <div className="skills-wrapper">

@@ -1,16 +1,16 @@
 import React from 'react';
-import { Cpu, Wind, Sparkles, Github, Linkedin, ArrowRight } from 'lucide-react';
+import { Cpu, Wind, Sparkles, Github, Linkedin, ArrowRight, Terminal } from 'lucide-react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import './Hero.css';
 
-const Hero = ({ onOpenResume }) => {
+const Hero = ({ onOpenResume, onOpenTerminal }) => {
   const revealRef = useScrollReveal();
 
   const highlights = [
     { label: 'B.E. CSE CGPA', value: '8.35 / 10' },
     { label: 'Current Lab', value: 'TANCAM × AIVON' },
     { label: 'Innovation Awards', value: "TNWISE '26 & SCIMIT '25" },
-    { label: 'Global Network', value: '250+ IEEE Ambassadors' },
+    { label: 'Earned Credentials', value: '35+ Verified Certs' },
   ];
 
   return (
@@ -42,8 +42,8 @@ const Hero = ({ onOpenResume }) => {
         <p className="hero-desc text-body">
           Third-year B.E. Computer Science &amp; Engineering student building intelligent,
           connected systems across <strong>Computer Vision</strong>, <strong>AIoT hardware</strong>,
-          and <strong>full-stack web</strong>. Co-Founder of <strong>AIVON</strong> and
-          Ambassador Co-Lead at <strong>IEEE YESIST12</strong>.
+          and <strong>full-stack web</strong>. Co-Founder of <strong>AIVON</strong>,
+          Vice-Chair of <strong>JIT IEEE SB &amp; SSIT</strong>, and <strong>IEEE YESIST12</strong> Ambassador Co-Lead.
         </p>
 
         <div className="hero-actions">
@@ -53,6 +53,14 @@ const Hero = ({ onOpenResume }) => {
           </a>
           <button onClick={onOpenResume} className="btn-secondary glass glass-hover">
             <span>View Full Resume</span>
+          </button>
+          <button
+            onClick={onOpenTerminal}
+            className="btn-terminal glass glass-hover"
+            title="Shortcut: Ctrl + K"
+          >
+            <Terminal size={16} />
+            <span>sonal.exe</span>
           </button>
           <div className="hero-social-pills">
             <a

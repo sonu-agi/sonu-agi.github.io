@@ -110,12 +110,20 @@
   border-radius: var(--radius-lg);
 }
 
+.certifications-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
 .certifications-header {
   display: flex;
   align-items: center;
   gap: 0.65rem;
   color: var(--color-accent-deep);
-  margin-bottom: 1.25rem;
 }
 
 .certifications-header h3 {
@@ -123,25 +131,92 @@
   margin-bottom: 0;
 }
 
-.certifications-pills {
+.cert-filters {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.7rem;
+  gap: 0.45rem;
 }
 
-.cert-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.6rem 1.05rem;
+.cert-filter-btn {
+  padding: 0.42rem 0.9rem;
   border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.75);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  background: rgba(255, 255, 255, 0.65);
   border: 1px solid rgba(44, 48, 53, 0.08);
-  font-size: 0.88rem;
+  transition: all 0.2s ease;
+}
+
+.cert-filter-btn:hover {
   color: var(--color-text);
 }
 
-.cert-pill svg {
+.cert-filter-btn.active {
+  background: var(--color-text);
+  color: var(--color-base);
+  border-color: var(--color-text);
+}
+
+.cert-vault-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+@media (min-width: 640px) {
+  .cert-vault-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cert-vault-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cert-vault-card {
+  padding: 1rem 1.15rem;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(44, 48, 53, 0.07);
+  transition: all 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.cert-vault-card:hover {
+  background: rgba(255, 255, 255, 0.95);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(205, 178, 184, 0.16);
+}
+
+.cert-vault-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cert-star {
   color: var(--color-primary-deep);
-  flex-shrink: 0;
+}
+
+.cert-date {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-accent-deep);
+}
+
+.cert-vault-title {
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.4;
+}
+
+.cert-vault-issuer {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
 }

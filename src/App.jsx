@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Projects from './components/Projects';
@@ -8,22 +8,39 @@ import About from './components/About';
 import Resume from './components/Resume';
 import Gallery from './components/Gallery';
 import Contact from './components/Contact';
+import ChaosTerminal from './components/ChaosTerminal';
 
 function App() {
   const [isResumeOpen, setIsResumeOpen] = useState(false);
+  const [isTerminalOpen, setIsTerminalOpen] = useState(false);
   const [currentPage, setCurrentPage] = useState('home');
+
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        setIsTerminalOpen((prev) => !prev);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, []);
 
   return (
     <div className="app-container">
       <Navbar
         onOpenResume={() => setIsResumeOpen(true)}
+        onOpenTerminal={() => setIsTerminalOpen(true)}
         currentPage={currentPage}
         onNavigate={setCurrentPage}
       />
 
       {currentPage === 'home' ? (
         <main>
-          <Hero onOpenResume={() => setIsResumeOpen(true)} />
+          <Hero
+            onOpenResume={() => setIsResumeOpen(true)}
+            onOpenTerminal={() => setIsTerminalOpen(true)}
+          />
           <Projects />
           <Experience />
           <Achievements />
@@ -37,6 +54,7 @@ function App() {
       )}
 
       <Resume isOpen={isResumeOpen} onClose={() => setIsResumeOpen(false)} />
+      <ChaosTerminal isOpen={isTerminalOpen} onClose={() => setIsTerminalOpen(false)} />
     </div>
   );
 }

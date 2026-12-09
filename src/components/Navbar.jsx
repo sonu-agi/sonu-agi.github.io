@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X, FileText } from 'lucide-react';
+import { Menu, X, FileText, Terminal } from 'lucide-react';
 import './Navbar.css';
 
-const Navbar = ({ onOpenResume, currentPage, onNavigate }) => {
+const Navbar = ({ onOpenResume, onOpenTerminal, currentPage, onNavigate }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
@@ -101,6 +101,15 @@ const Navbar = ({ onOpenResume, currentPage, onNavigate }) => {
             </a>
           ))}
           <button
+            onClick={onOpenTerminal}
+            className="navbar-terminal-btn"
+            title="Open interactive terminal (Ctrl+K)"
+            aria-label="Open interactive terminal"
+          >
+            <Terminal size={14} />
+            <span>sonal.exe</span>
+          </button>
+          <button
             onClick={onOpenResume}
             className="navbar-resume-btn"
           >
@@ -132,6 +141,16 @@ const Navbar = ({ onOpenResume, currentPage, onNavigate }) => {
             </a>
           ))}
         </div>
+        <button
+          className="mobile-terminal-btn"
+          onClick={() => {
+            setIsMobileMenuOpen(false);
+            onOpenTerminal();
+          }}
+        >
+          <Terminal size={16} />
+          <span>Launch sonal.exe</span>
+        </button>
         <button
           className="mobile-resume-btn"
           onClick={() => {

@@ -97,6 +97,28 @@
   box-shadow: 0 6px 18px rgba(156, 106, 118, 0.25);
 }
 
+.navbar-terminal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.46rem 0.9rem;
+  border-radius: 9999px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text);
+  background: rgba(205, 178, 184, 0.22);
+  border: 1px solid rgba(156, 106, 118, 0.28);
+  transition: all var(--transition-smooth);
+}
+
+.navbar-terminal-btn:hover {
+  background: #1d2026;
+  color: #cdb2b8;
+  border-color: #1d2026;
+  transform: translateY(-1px);
+}
+
 .mobile-menu-btn {
   display: block;
   background: none;
@@ -147,6 +169,21 @@
 .mobile-link.active,
 .mobile-link:hover {
   color: var(--color-primary-deep);
+}
+
+.mobile-terminal-btn {
+  margin-top: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.25rem;
+  border-radius: 9999px;
+  background: rgba(205, 178, 184, 0.24);
+  color: var(--color-text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-weight: 600;
+  font-size: 0.9rem;
 }
 
 .mobile-resume-btn {

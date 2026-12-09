@@ -1,0 +1,208 @@
+import React, { useState, useEffect, useRef } from 'react';
+import { Terminal, X, Sparkles } from 'lucide-react';
+import './ChaosTerminal.css';
+
+const COMMANDS = {
+  help: [
+    'Available commands:',
+    '  whoami           — the unfiltered intro',
+    '  leadership       — IEEE, clubs & marketing impact',
+    '  projects         — what I actually built',
+    '  certs            — highlights from 35+ certificates',
+    '  chaos            — roll a random real-life side quest',
+    '  links            — GitHub, LinkedIn & email',
+    '  sudo hire-sonal  — run recruiter eligibility check',
+    '  clear            — wipe terminal output',
+  ],
+  whoami: [
+    'Sonal Agnes S (aka sonu-agi)',
+    'Role: 3rd-year B.E. CSE @ JIT (8.35/10 CGPA) | Student Intern @ TANCAM | Co-Founder @ AIVON',
+    'Vibe: 50% rigorous AIoT/CV engineering, 50% "wait what if we built this at 1 AM?"',
+    'Languages: English, Tamil, Telugu (and Python/C++/JS when the compiler cooperates).',
+  ],
+  leadership: [
+    'Leadership, Marketing & Community Highlights:',
+    '  • Ambassador Co-Lead @ IEEE YESIST12 (2026) — global outreach & campaigns across 250+ ambassadors in 40+ countries',
+    '  • Vice-Chair @ JIT IEEE Student Branch (Jan 2026–Present) & JIT IEEE SSIT Chapter (Aug 2025–Present)',
+    '  • Editor-in-Chief @ JIT IEEE Monthly Newsletter Editorial Board (Oct 2025–Present) — editorial & content marketing',
+    '  • Student Coordinator @ Linguabridge Club & Intel Unnati Data-Centric Lab',
+    '  • Co-Founder @ AIVON SOLUTIONS — pitching, docs & TNWISE ’26 Rs. 10,000 win',
+  ],
+  projects: [
+    'Selected Engineering Builds:',
+    '  [1] AIVON ShieldX — ESP32 + Firebase smart helmet (TNWISE ’26 Special Prize / 4th Place)',
+    '  [2] Basketball Drone Analytics — YOLO + OpenCV tracking (SCIMIT ’25 3rd Place)',
+    '  [3] InvisiCloak — Real-time OpenCV HSV background invisibility effect',
+    '  [4] Institutional Web Portals — Transport & campus info systems @ JIT',
+    '  [5] Autonomous Logistics Nav — Route optimization & telemetry algorithms',
+  ],
+  certs: [
+    'Certificate Vault Highlights (35+ earned across Sem 1–5):',
+    '  • ISRO START (Space Science & Tech, 19.5 hrs) — ISRO / IIRS Dehradun',
+    '  • Ignite India Certified Practice Venture (42 hrs) — Wadhwani Foundation',
+    '  • LangChain Document Retriever & Newsletter AI Agent — Analytics Vidhya',
+    '  • SMARTX BotCraft AI Assistant — JIT IEEE SB × IEEE Biometrics × Here & Now AI',
+    '  • IEEEXtreme 19.0 (Team Brainiacs, +19,000 participants) — IEEE',
+    '  • AWS Cloud Practitioner Essentials, Microsoft Python, Intel AI/ML & n8n MasterClass',
+  ],
+  links: [
+    'GitHub   → https://github.com/sonu-agi',
+    'LinkedIn → https://www.linkedin.com/in/sonal-agnes',
+    'Email    → sonalagnes.s@gmail.com',
+  ],
+  'sudo hire-sonal': [
+    '[sudo] verifying candidate credentials...',
+    '  ✓ AI/ML, YOLO, OpenCV & LangChain ........... PASS',
+    '  ✓ Embedded IoT (ESP32, NodeMCU, Node-RED) ... PASS',
+    '  ✓ TANCAM 3DEXPERIENCE + MIT + USIM .......... PASS',
+    '  ✓ Leadership & Marketing (250+ Ambassadors) . PASS',
+    'Result: Ready to ship. Scroll to #contact or email sonalagnes.s@gmail.com!',
+  ],
+};
+
+const CHAOS_ROLLS = [
+  'Side Quest Rolled: Debugging ESP32 helmet telemetry while pretending thermal simulations are totally chill.',
+  'Side Quest Rolled: Turning an OpenCV color-mask script into a full Harry Potter InvisiCloak.',
+  'Side Quest Rolled: Coordinating 250+ IEEE YESIST12 ambassadors across 40+ countries before 9 AM class.',
+  'Side Quest Rolled: Fine-tuning YOLO on basketball footage and accidentally becoming a sports analyst.',
+  'Side Quest Rolled: Editing the JIT IEEE Monthly Newsletter while building LangChain RAG agents.',
+];
+
+const INITIAL_HISTORY = [
+  { type: 'system', text: 'sonal.exe v2026.12 — interactive portfolio console' },
+  { type: 'system', text: 'Type "help" or click a quick command below.' },
+];
+
+const ChaosTerminal = ({ isOpen, onClose }) => {
+  const [input, setInput] = useState('');
+  const [history, setHistory] = useState(INITIAL_HISTORY);
+  const [chaosIndex, setChaosIndex] = useState(0);
+  const endRef = useRef(null);
+  const inputRef = useRef(null);
+
+  useEffect(() => {
+    if (isOpen) {
+      document.body.style.overflow = 'hidden';
+      setTimeout(() => inputRef.current?.focus(), 60);
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [isOpen]);
+
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape' && isOpen) onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [isOpen, onClose]);
+
+  useEffect(() => {
+    endRef.current?.scrollIntoView({ behavior: 'smooth' });
+  }, [history]);
+
+  const runCommand = (rawCmd) => {
+    const cmd = rawCmd.trim().toLowerCase();
+    if (!cmd) return;
+
+    if (cmd === 'clear') {
+      setHistory(INITIAL_HISTORY);
+      return;
+    }
+
+    const nextEntries = [{ type: 'input', text: `sonal@portfolio:~$ ${rawCmd.trim()}` }];
+
+    if (cmd === 'chaos') {
+      const pick = CHAOS_ROLLS[chaosIndex % CHAOS_ROLLS.length];
+      setChaosIndex((prev) => prev + 1);
+      nextEntries.push({ type: 'accent', text: pick });
+    } else if (COMMANDS[cmd]) {
+      COMMANDS[cmd].forEach((line) => nextEntries.push({ type: 'output', text: line }));
+    } else {
+      nextEntries.push({
+        type: 'error',
+        text: `Command not found: "${cmd}". Try "help", "chaos", or "sudo hire-sonal".`,
+      });
+    }
+
+    setHistory((prev) => [...prev, ...nextEntries]);
+  };
+
+  if (!isOpen) return null;
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    runCommand(input);
+    setInput('');
+  };
+
+  const quickCommands = ['whoami', 'leadership', 'projects', 'certs', 'chaos', 'sudo hire-sonal'];
+
+  return (
+    <div
+      className="terminal-overlay"
+      onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label="Interactive Sonal Terminal"
+    >
+      <div className="terminal-window" onClick={(e) => e.stopPropagation()}>
+        <div className="terminal-titlebar">
+          <div className="terminal-dots">
+            <button type="button" className="dot red" onClick={onClose} aria-label="Close terminal" />
+            <span className="dot yellow" />
+            <span className="dot green" />
+          </div>
+          <div className="terminal-title">
+            <Terminal size={14} />
+            <span>sonal.exe — bash</span>
+          </div>
+          <button type="button" className="terminal-close" onClick={onClose} aria-label="Close">
+            <X size={18} />
+          </button>
+        </div>
+
+        <div className="terminal-quick-bar">
+          {quickCommands.map((cmd) => (
+            <button
+              key={cmd}
+              type="button"
+              className="terminal-chip"
+              onClick={() => runCommand(cmd)}
+            >
+              {cmd === 'chaos' && <Sparkles size={12} />}
+              <span>{cmd}</span>
+            </button>
+          ))}
+        </div>
+
+        <div className="terminal-body" onClick={() => inputRef.current?.focus()}>
+          {history.map((entry, idx) => (
+            <div key={idx} className={`terminal-line ${entry.type}`}>
+              {entry.text}
+            </div>
+          ))}
+          <div ref={endRef} />
+        </div>
+
+        <form className="terminal-input-row" onSubmit={handleSubmit}>
+          <span className="terminal-prompt">sonal@portfolio:~$</span>
+          <input
+            ref={inputRef}
+            type="text"
+            value={input}
+            onChange={(e) => setInput(e.target.value)}
+            placeholder="type a command (try 'help' or 'chaos')..."
+            className="terminal-input"
+            aria-label="Terminal command input"
+          />
+        </form>
+      </div>
+    </div>
+  );
+};
+
+export default ChaosTerminal;

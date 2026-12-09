@@ -162,6 +162,24 @@
   color: var(--color-text);
 }
 
+.btn-terminal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 1rem 1.4rem;
+  border-radius: 9999px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-primary-deep);
+}
+
+.btn-terminal:hover {
+  background: #1d2026;
+  color: #cdb2b8;
+}
+
 .hero-social-pills {
   display: flex;
   gap: 0.65rem;
