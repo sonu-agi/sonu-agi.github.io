@@ -117,6 +117,53 @@ const Gallery = ({ onBackHome }) => {
       ],
       tags: ['USIM Malaysia', 'MIT Chennai', 'NodeMCU', 'Power BI'],
     },
+    {
+      id: 'neerva-vision-gallery',
+      title: 'Neerva Vision — Edge AI Rescue Buoy & Pipeline',
+      category: 'Labs & Startups',
+      date: '2025 – 2026',
+      accent: 'blue',
+      icon: FlaskConical,
+      coverImage: './media/neerva-cover.jpg',
+      coverAlt: 'NEERVA autonomous water rescue buoy concept render',
+      media: [
+        { src: './media/neerva-cover.jpg', caption: 'NEERVA Autonomous Water Rescue Buoy Render' },
+        { src: './media/neerva-architecture.jpg', caption: 'Edge AI Detection, LSTM Sequence Analysis & Alert Pipeline' },
+        { src: './media/neerva-alert-flow.jpg', caption: 'Firebase Cloud Messaging & Buoy Dispatch Alert Flow' },
+      ],
+      description:
+        'Multi-stage Edge AI computer vision pipeline pairing Raspberry Pi 5, YOLOv11 + BoT-SORT tracking, PyTorch LSTM, and Firebase lifeguard alerts.',
+      details:
+        'Built an end-to-end automated drowning-detection and water rescue pipeline designed for Raspberry Pi 5 / Jetson Nano edge deployments. Raw camera frames go through Gaussian denoising and LAB-space CLAHE contrast normalization before YOLOv11 detection, BoT-SORT tracking, and 30-frame PyTorch LSTM distress classification trigger lifeguard alerts and buoy dispatch.',
+      highlights: [
+        'Solved water-surface glare and low-light contrast drop with OpenCV LAB-CLAHE preprocessing.',
+        'Combined YOLOv11 object detection + BoT-SORT multi-object tracking with a 30-frame LSTM struggle classifier.',
+        'Connected emergency event triggers to Firebase Cloud Messaging and local buoy alert modules.',
+      ],
+      tags: ['YOLOv11', 'PyTorch LSTM', 'OpenCV', 'Raspberry Pi 5', 'Firebase FCM'],
+    },
+    {
+      id: 'knn-manipulator-gallery',
+      title: 'Visualized KNN Manipulator — Interactive ML Tool',
+      category: 'Labs & Startups',
+      date: '2026',
+      accent: 'sage',
+      icon: Cpu,
+      coverImage: './media/knn-playground.png',
+      coverAlt: 'Visualized KNN Manipulator live playground showing decision boundaries and K neighbors',
+      media: [
+        { src: './media/knn-playground.png', caption: 'Live Decision Boundary, Euclidean/Manhattan Radius & K-Voting Inspector' },
+      ],
+      description:
+        'Browser-based interactive K-Nearest Neighbors playground helping ML beginners visualize distance metrics and decision boundaries live.',
+      details:
+        'Built and deployed a zero-backend HTML5 Canvas interactive ML visualizer on GitHub Pages so learners can drag class points, toggle Euclidean circles vs. Manhattan diamonds, inspect Outlier Traps, and watch live K-nearest voting recalculate in real time.',
+      highlights: [
+        'Renders pixel-level KNN decision regions, live neighbor distance lines, and ranked tie/vote breakdowns.',
+        'Deployed live at https://sonu-agi.github.io/K-Nearest-Neighbors/.',
+      ],
+      tags: ['JavaScript', 'HTML5 Canvas', 'KNN', 'GitHub Pages'],
+    },
   ];
 
   const filteredMilestones =
@@ -162,6 +209,17 @@ const Gallery = ({ onBackHome }) => {
             </div>
 
             <p className="text-body mt-4">{selectedItem.details}</p>
+
+            {selectedItem.media && selectedItem.media.length > 0 && (
+              <div className="sub-page-media-grid">
+                {selectedItem.media.map((mediaItem) => (
+                  <figure key={mediaItem.src} className="sub-page-media-card">
+                    <img src={mediaItem.src} alt={mediaItem.caption} loading="lazy" />
+                    <figcaption>{mediaItem.caption}</figcaption>
+                  </figure>
+                ))}
+              </div>
+            )}
 
             <h3 className="detail-highlights-title">Key Highlights</h3>
             <ul className="detail-highlights-list">
@@ -246,9 +304,15 @@ const Gallery = ({ onBackHome }) => {
                 className={`gallery-item glass glass-hover cursor-pointer accent-${item.accent}`}
                 onClick={() => handleItemClick(item)}
               >
-                <div className={`milestone-icon-box accent-${item.accent}`}>
-                  <IconComp size={24} />
-                </div>
+                {item.coverImage ? (
+                  <div className="milestone-cover-wrap">
+                    <img src={item.coverImage} alt={item.coverAlt || item.title} loading="lazy" />
+                  </div>
+                ) : (
+                  <div className={`milestone-icon-box accent-${item.accent}`}>
+                    <IconComp size={24} />
+                  </div>
+                )}
                 <div className="item-content">
                   <div className="milestone-meta">
                     <span className="milestone-cat">{item.category}</span>

@@ -57,10 +57,10 @@ const Achievements = () => {
         'Leading chapter strategy, speaker outreach, swearing-in ceremonies, and hands-on workshops like SMARTX BotCraft AI Assistant.',
     },
     {
-      role: 'Co-Founder — Venture Pitching & Documentation',
+      role: 'System Integrations Lead — Operations & Comms',
       org: 'AIVON SOLUTIONS · Jan 2026 – Present',
       detail:
-        'Driving pitch decks, technical documentation, partner networking, communications, and workflow integration for the AIVON × TANCAM initiative.',
+        'Driving system integration, technical documentation, partner networking, communications, and workflow coordination for the AIVON × TANCAM initiative.',
     },
     {
       role: 'Innovation Ambassador — Campus Innovation',

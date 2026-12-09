@@ -46,7 +46,12 @@ const Projects = () => {
       accent: 'rose',
       icon: Shield,
       summary:
-        'Sensor-based accident-detection and emergency-response smart helmet built with Team AIVON. Awarded Special Prize / 4th Place (Rs. 10,000) at TNWISE ’26 (hosted by TANCAM — TIDCO & Dassault Systèmes), where I drive software, integration, docs, workflows, and comms.',
+        'Sensor-based accident-detection and emergency-response smart helmet built with Team AIVON. Awarded Special Prize / 4th Place (Rs. 10,000) at TNWISE ’26 (hosted by TANCAM — TIDCO & Dassault Systèmes), where I lead system integration, software, docs, and workflows.',
+      problem:
+        'Two-wheeler accident victims often lose critical response minutes when incapacitated or isolated without automated telemetry and alert routing.',
+      pipeline: ['Helmet Sensors', 'Python Data Handling', 'Firebase Sync', 'Emergency Dispatch'],
+      outcome:
+        'Awarded Special Prize / 4th Place (Rs. 10,000 Innovation Award) at TNWISE ’26 and progressed into the AIVON × TANCAM incubation track.',
       tags: ['Python', 'Firebase', 'System Integration', 'AIoT', 'Docs & Comms'],
       highlights: [
         'Led software and application-side data handling (Python & Firebase), system integration, testing, and debugging alongside the hardware team.',
@@ -64,6 +69,15 @@ const Projects = () => {
       icon: Waves,
       summary:
         'Real-time Edge AI computer vision pipeline for autonomous water rescue: combines OpenCV LAB-CLAHE preprocessing, fine-tuned YOLOv11 + BoT-SORT tracking, PyTorch LSTM temporal sequence analysis, and Firebase Cloud Messaging alerts.',
+      problem:
+        'Pool and coastal surveillance cameras suffer from harsh water glare and missed struggling swimmers when relying on single-frame object detection alone.',
+      pipeline: ['OpenCV LAB-CLAHE', 'YOLOv11 + BoT-SORT', 'PyTorch LSTM (30f)', 'Firebase Buoy Alert'],
+      outcome:
+        'Delivered an end-to-end Raspberry Pi 5 / Jetson-ready rescue alerting pipeline with automated lifeguard FCM notifications and buoy coordinate dispatch.',
+      media: [
+        { src: './media/neerva-cover.jpg', caption: 'Autonomous Rescue Buoy Hardware Concept' },
+        { src: './media/neerva-architecture.jpg', caption: 'Edge AI Detection, LSTM & Firebase Alert Pipeline' },
+      ],
       tags: ['Python', 'YOLOv11', 'PyTorch LSTM', 'OpenCV', 'Firebase FCM'],
       highlights: [
         'Preprocesses water video feeds with Gaussian noise reduction and LAB-space CLAHE normalization for glare and low-light robustness.',
@@ -81,6 +95,11 @@ const Projects = () => {
       icon: Eye,
       summary:
         'Computer vision pipeline built to detect players and the ball from recorded footage and live feeds for tactical performance insights and event analysis.',
+      problem:
+        'Coaches lack lightweight, automated player and ball tracking on standard court video feeds without expensive multi-camera motion-capture rigs.',
+      pipeline: ['Court Footage / Live Feed', 'Dataset Curation', 'Fine-Tuned YOLO', 'Event Analytics'],
+      outcome:
+        "Won 3rd Place at the SCIMIT '25 Project Expo for applied sports analytics and real-time inference accuracy.",
       tags: ['Python', 'YOLO', 'OpenCV', 'Computer Vision'],
       highlights: [
         'Prepared domain datasets and fine-tuned a pretrained YOLO detection model for fast-moving court environments.',
@@ -98,6 +117,11 @@ const Projects = () => {
       icon: Building2,
       summary:
         'Multimodal civic intelligence platform uniting a FastAPI + scikit-learn Random Forest grievance predictor, a Next.js geospatial hotspot dashboard (Recharts & Leaflet), an Expo citizen app, and an AI image-routing pipeline.',
+      problem:
+        'Municipal grievance portals capture raw citizen complaints without geospatial hotspot triage, satisfaction prediction, or unified mobile-to-admin visibility.',
+      pipeline: ['Expo Citizen Input', 'FastAPI + CV Engine', 'Random Forest Model', 'Next.js + Leaflet Map'],
+      outcome:
+        'Shipped a public full-stack platform linking FastAPI ML inference, Firestore storage, a Leaflet/Recharts municipal dashboard, and a mobile client.',
       tags: ['FastAPI', 'Next.js', 'Random Forest', 'Leaflet', 'React Native'],
       highlights: [
         'Trained a scikit-learn Random Forest classifier (bmc_model.py) on municipal grievance datasets to predict citizen satisfaction outcomes.',
@@ -115,6 +139,14 @@ const Projects = () => {
       icon: SlidersHorizontal,
       summary:
         'Interactive HTML5 Canvas playground built for ML beginners to manipulate data points, tune K (1–15), switch Euclidean vs. Manhattan distances, and inspect live K-Nearest Neighbors voting.',
+      problem:
+        'Beginners learning K-Nearest Neighbors struggle to build intuition from static textbook formulas for K sensitivity, distance geometry, and outliers.',
+      pipeline: ['Canvas Dataset Brush', 'K (1–15) & Metric Toggle', 'Neighbor Distance Calc', 'Live Region Coloring'],
+      outcome:
+        'Deployed live on GitHub Pages with 4 interactive datasets, Outlier Trap mode, and real-time neighbor radius rendering.',
+      media: [
+        { src: './media/knn-playground.png', caption: 'Live Decision Boundary, K-Nearest Radius & Voting Inspector' },
+      ],
       tags: ['JavaScript', 'HTML5 Canvas', 'KNN', 'CSS'],
       highlights: [
         'Renders real-time decision boundary shading, Euclidean circles vs. Manhattan diamonds, and numbered neighbor lines.',
@@ -132,6 +164,11 @@ const Projects = () => {
       icon: QrCode,
       summary:
         'TypeScript and React academic project portal with multi-criteria filtering, instant QR code generation for sharing project submissions, document linking, and Gemini-powered idea assistance.',
+      problem:
+        'Department project expos need fast filtering across years and tracks plus scannable QR sharing for demo booths and documentation.',
+      pipeline: ['React + TS Directory', 'Multi-Track Filter', 'QR Code Generator', 'Gemini Idea Helper'],
+      outcome:
+        'Published open-source portal supporting instant QR booth sharing, multi-criteria filtering, and AI brainstorming.',
       tags: ['React', 'TypeScript', 'qrcode.react', 'Gemini AI', 'Vite'],
       highlights: [
         'Implemented multi-dimensional filtering and sorting across year, department, category, and keywords.',
@@ -149,6 +186,11 @@ const Projects = () => {
       icon: PenLine,
       summary:
         'React 19 + TypeScript content studio using Gemini 1.5 Flash to draft LinkedIn posts from a topic, refine them across tone modes (Detailed, Punchy, Thought-Leader), preview media, and schedule posts.',
+      problem:
+        'Maintaining consistent technical storytelling across engineering clubs and startups takes heavy manual drafting and formatting time.',
+      pipeline: ['Topic Prompt', 'Gemini 1.5 Flash Draft', 'Tone & Vibe Refiner', 'Live Post Preview & Queue'],
+      outcome:
+        'Open-sourced a complete TypeScript studio unifying AI post drafting, live LinkedIn feed preview, and scheduling workflows.',
       tags: ['React 19', 'TypeScript', 'Framer Motion', 'Gemini AI', 'Vite'],
       highlights: [
         'Built AI topic-to-post generation and multi-vibe rewriting workflows powered by @google/generative-ai.',
@@ -165,6 +207,11 @@ const Projects = () => {
       icon: Globe,
       summary:
         'Institutional transportation and campus information web applications and portals engineered during the Jeppiaar Institute of Technology project internship.',
+      problem:
+        'Students and campus teams needed faster browser-based access to route schedules and internal academic portal workflows.',
+      pipeline: ['Requirement Scoping', 'Responsive Frontend', 'Interactive Routing', 'Campus Deployment'],
+      outcome:
+        'Delivered internal campus transport and information portals used during the JIT Project Internship.',
       tags: ['HTML', 'CSS', 'JavaScript', 'Responsive UI'],
       highlights: [
         'Developed institutional web applications and portals, including transportation-related and campus information systems, using HTML, CSS, and JavaScript.',
@@ -205,6 +252,46 @@ const Projects = () => {
               </button>
             ))}
           </div>
+        </div>
+
+        <div className="visual-proof-strip animate-reveal">
+          <div
+            className="visual-proof-card glass glass-hover"
+            onClick={() => setSelectedProject(projects.find((p) => p.id === 'neerva-vision'))}
+            role="button"
+            tabIndex={0}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                setSelectedProject(projects.find((p) => p.id === 'neerva-vision'));
+              }
+            }}
+          >
+            <div className="visual-proof-img-wrap">
+              <img src="./media/neerva-cover.jpg" alt="Neerva autonomous rescue buoy render" loading="lazy" />
+            </div>
+            <div className="visual-proof-body">
+              <span className="visual-proof-kicker">Featured Edge AI Hardware &amp; CV</span>
+              <h3>Neerva Vision — Autonomous Rescue Buoy</h3>
+              <p>Inspect hardware concept render &amp; YOLOv11 + LSTM system diagram inside the case study.</p>
+            </div>
+          </div>
+
+          <a
+            href="https://sonu-agi.github.io/K-Nearest-Neighbors/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="visual-proof-card glass glass-hover"
+          >
+            <div className="visual-proof-img-wrap">
+              <img src="./media/knn-playground.png" alt="Visualized KNN Manipulator interactive canvas preview" loading="lazy" />
+            </div>
+            <div className="visual-proof-body">
+              <span className="visual-proof-kicker">Interactive Live Deployment</span>
+              <h3>Visualized KNN Manipulator <ExternalLink size={15} style={{ display: 'inline', verticalAlign: 'middle' }} /></h3>
+              <p>Drag points, toggle Euclidean vs. Manhattan metrics &amp; watch K-nearest voting recalculate live.</p>
+            </div>
+          </a>
         </div>
 
         <div className="projects-grid">
@@ -334,6 +421,43 @@ const Projects = () => {
             </h3>
             <p className="project-modal-summary">{selectedProject.summary}</p>
 
+            {selectedProject.problem && (
+              <div className="case-study-block">
+                <h4 className="project-modal-subtitle">Engineering Problem</h4>
+                <p className="case-study-text">{selectedProject.problem}</p>
+              </div>
+            )}
+
+            {selectedProject.pipeline && (
+              <div className="case-study-block">
+                <h4 className="project-modal-subtitle">System Architecture &amp; Flow</h4>
+                <div className="case-study-pipeline">
+                  {selectedProject.pipeline.map((stage, idx) => (
+                    <React.Fragment key={stage}>
+                      <span className="pipeline-node">{stage}</span>
+                      {idx < selectedProject.pipeline.length - 1 && (
+                        <span className="pipeline-arrow" aria-hidden="true">→</span>
+                      )}
+                    </React.Fragment>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {selectedProject.media && selectedProject.media.length > 0 && (
+              <div className="case-study-block">
+                <h4 className="project-modal-subtitle">Visual Proof &amp; Diagrams</h4>
+                <div className="case-study-media-grid">
+                  {selectedProject.media.map((m) => (
+                    <figure key={m.src} className="case-study-media-card">
+                      <img src={m.src} alt={m.caption} loading="lazy" />
+                      <figcaption>{m.caption}</figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </div>
+            )}
+
             <h4 className="project-modal-subtitle">Key Engineering Contributions</h4>
             <ul className="project-modal-list">
               {selectedProject.highlights.map((item, idx) => (
@@ -343,6 +467,12 @@ const Projects = () => {
                 </li>
               ))}
             </ul>
+
+            {selectedProject.outcome && (
+              <div className="case-study-outcome">
+                <strong>Outcome:</strong> {selectedProject.outcome}
+              </div>
+            )}
 
             <div className="project-tags mt-4">
               {selectedProject.tags.map((tag) => (

@@ -18,12 +18,12 @@ const Experience = () => {
       current: true,
     },
     {
-      role: 'Co-Founder',
+      role: 'System Integrations Lead',
       company: 'AIVON SOLUTIONS (AIVON ShieldX)',
       location: 'Chennai, India',
       date: 'Jan 2026 – Present',
       description:
-        'Co-founded AIVON (Udyam-registered AIoT venture), engineering AIVON ShieldX — a sensor-based accident-detection and emergency-response smart helmet for two-wheeler riders that won the TNWISE ’26 Special Prize / 4th Place (Rs. 10,000 Innovation Award).',
+        'Leading software-side data integration, testing, technical documentation, workflow coordination, and partner communications for AIVON SOLUTIONS (Udyam-registered AIoT startup), supporting AIVON ShieldX — winner of the TNWISE ’26 Special Prize / 4th Place (Rs. 10,000 Innovation Award).',
       icon: <Activity size={18} />,
       current: true,
     },

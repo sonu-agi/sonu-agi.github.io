@@ -42,7 +42,7 @@ const Hero = ({ onOpenResume, onOpenTerminal }) => {
         <p className="hero-desc text-body">
           Third-year B.E. Computer Science &amp; Engineering student building intelligent,
           connected systems across <strong>Computer Vision</strong>, <strong>AIoT software &amp; integration</strong>,
-          and <strong>full-stack web</strong>. Co-Founder of <strong>AIVON</strong> and
+          and <strong>full-stack web</strong>. System Integrations Lead at <strong>AIVON SOLUTIONS</strong> and
           Vice-Chair of <strong>JIT IEEE SB &amp; SSIT</strong>.
         </p>
 

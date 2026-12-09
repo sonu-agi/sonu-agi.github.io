@@ -16,7 +16,7 @@ const COMMANDS = {
   ],
   whoami: [
     'Sonal Agnes S (aka sonu-agi)',
-    'Role: 3rd-year B.E. CSE @ JIT (8.32/10 CGPA) | Student Intern @ TANCAM | Co-Founder @ AIVON',
+    'Role: 3rd-year B.E. CSE @ JIT (8.32/10 CGPA) | Student Intern @ TANCAM | System Integrations Lead @ AIVON',
     'Vibe: 50% rigorous AIoT/CV engineering, 50% "wait what if we built this at 1 AM?"',
     'Languages: English, Tamil, Telugu (and Python/C++/JS when the compiler cooperates).',
   ],
@@ -27,7 +27,7 @@ const COMMANDS = {
     '  • Ambassador Co-Lead @ IEEE YESIST12 (2026) — student outreach & community campaigns',
     '  • Innovation Ambassador — Innovation Ambassador Program (Completed Training & Certified)',
     '  • Student Coordinator @ Linguabridge Club & Intel Unnati Data-Centric Lab',
-    '  • Co-Founder @ AIVON SOLUTIONS — pitching, docs & TNWISE ’26 Rs. 10,000 win',
+    '  • System Integrations Lead @ AIVON SOLUTIONS — software integration, docs & TNWISE ’26 Rs. 10,000 win',
   ],
   projects: [
     'Selected Engineering Builds:',

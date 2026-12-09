@@ -105,6 +105,16 @@ const Resume = ({ isOpen, onClose }) => {
 
           <div className="resume-item">
             <div className="resume-item-header">
+              <span className="resume-company">System Integrations Lead – AIVON SOLUTIONS (AIVON ShieldX)</span>
+              <span className="resume-date">Jan 2026 – Present</span>
+            </div>
+            <ul className="resume-list">
+              <li>Leading application-side data handling (Python &amp; Firebase), system integration, testing, technical documentation, and workflow coordination for an Udyam-registered AIoT startup.</li>
+            </ul>
+          </div>
+
+          <div className="resume-item">
+            <div className="resume-item-header">
               <span className="resume-company">Project Intern – Jeppiaar Institute of Technology</span>
               <span className="resume-date">Jan 2025 – Dec 2026</span>
             </div>
