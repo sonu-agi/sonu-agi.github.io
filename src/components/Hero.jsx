@@ -31,7 +31,7 @@ const Hero = ({ onOpenResume, onOpenTerminal }) => {
           </div>
           <div className="hero-status-pill glass">
             <span className="status-dot"></span>
-            <span>Student Intern @ TANCAM 3DEXPERIENCE Lab</span>
+            <span>Student Intern @ TANCAM (AIVON × TANCAM)</span>
           </div>
         </div>
 
@@ -41,7 +41,7 @@ const Hero = ({ onOpenResume, onOpenTerminal }) => {
 
         <p className="hero-desc text-body">
           Third-year B.E. Computer Science &amp; Engineering student building intelligent,
-          connected systems across <strong>Computer Vision</strong>, <strong>AIoT hardware</strong>,
+          connected systems across <strong>Computer Vision</strong>, <strong>AIoT software &amp; integration</strong>,
           and <strong>full-stack web</strong>. Co-Founder of <strong>AIVON</strong>,
           Vice-Chair of <strong>JIT IEEE SB &amp; SSIT</strong>, and <strong>IEEE YESIST12</strong> Ambassador Co-Lead.
         </p>

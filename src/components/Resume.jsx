@@ -65,7 +65,7 @@ const Resume = ({ isOpen, onClose }) => {
           <h3 className="resume-section-title">Summary</h3>
           <p className="resume-summary-text">
             Third-year B.E. CSE student (CGPA: 8.35/10) with internship experience in AI/ML, Computer Vision, IoT, and Web Development.
-            Currently a Student Intern at TANCAM supporting the AIVON × TANCAM initiative in the 3DEXPERIENCE Lab,
+            Currently a Student Intern at TANCAM supporting the AIVON × TANCAM initiative across software, integration, technical documentation, workflows, networking, and communications,
             following internships at MIT, USIM, and Jeppiaar Institute of Technology.
           </p>
 
@@ -86,8 +86,8 @@ const Resume = ({ isOpen, onClose }) => {
             <div><strong>AI / ML &amp; Data:</strong> Machine Learning, Deep Learning, NumPy, TensorFlow, PyTorch, YOLO, OpenCV, Data Analysis</div>
             <div><strong>Web Development:</strong> HTML, CSS, JavaScript, Frontend &amp; Backend Development, Responsive Design, Framer</div>
             <div><strong>Databases &amp; IoT:</strong> MySQL, MongoDB, Firebase, ESP32, NodeMCU/ESP8266, Sensors, Node-RED</div>
-            <div><strong>Tools &amp; Platforms:</strong> Git, GitHub, VS Code, Jupyter Notebook, Power BI, Excel, 3DEXPERIENCE Lab</div>
-            <div><strong>Core Strengths:</strong> Technical Documentation, Research, Problem Solving, Project Coordination</div>
+            <div><strong>Tools &amp; Platforms:</strong> Git, GitHub, VS Code, Jupyter Notebook, Power BI, Excel</div>
+            <div><strong>Core Strengths:</strong> Technical Documentation, System Integration, Workflow Coordination, Networking &amp; Comms, Leadership</div>
           </div>
 
           <h3 className="resume-section-title">Internships &amp; Technical Experience</h3>
@@ -98,8 +98,8 @@ const Resume = ({ isOpen, onClose }) => {
               <span className="resume-date">Sep 2026 – Present</span>
             </div>
             <ul className="resume-list">
-              <li>Supporting the AIVON × TANCAM initiative in the 3DEXPERIENCE Lab across POC validation, thermal simulation, and technical review.</li>
-              <li>Contributing to DFM and pilot trials by refining digital twin telemetry, batch tooling tolerances, and predictive AI modules.</li>
+              <li>Supporting the AIVON × TANCAM initiative primarily across software development, system integration, technical documentation, and workflow coordination.</li>
+              <li>Driving cross-team communications, partner networking, leadership support, and pilot execution alongside the engineering team.</li>
             </ul>
           </div>
 
@@ -162,7 +162,7 @@ const Resume = ({ isOpen, onClose }) => {
               <span className="resume-date">Python | ESP32 | Sensors | Firebase</span>
             </div>
             <ul className="resume-list">
-              <li>Contributed to a sensor-based accident-detection and emergency-response smart helmet, covering hardware prototyping, sensor integration, testing, debugging, and application-side data handling.</li>
+              <li>Contributed to a sensor-based accident-detection and emergency-response smart helmet, focusing on application-side data handling (Python &amp; Firebase), system integration, testing, debugging, and technical documentation.</li>
             </ul>
           </div>
 

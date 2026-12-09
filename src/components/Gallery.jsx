@@ -29,21 +29,21 @@ const Gallery = ({ onBackHome }) => {
   const milestones = [
     {
       id: 'tancam-aivon',
-      title: 'AIVON × TANCAM — 3DEXPERIENCE Lab',
+      title: 'AIVON × TANCAM — Software, Docs & Integration',
       category: 'Labs & Startups',
       date: 'Sep 2026 – Present',
       accent: 'rose',
       icon: FlaskConical,
       description:
-        'Advancing AIVON ShieldX through 3D modeling, thermal simulation, and DFM pilot trials inside the TANCAM 3DEXPERIENCE Lab.',
+        'Driving software, system integration, technical documentation, workflows, networking, and communications for the AIVON × TANCAM initiative.',
       details:
-        'As a Student Intern at the Tamil Nadu Centre of Excellence for Advanced Manufacturing (TANCAM) in Guindy, I support the AIVON × TANCAM initiative across POC validation (3D modeling, thermal simulation, and technical review).',
+        'As a Student Intern at the Tamil Nadu Centre of Excellence for Advanced Manufacturing (TANCAM) in Guindy, I support the AIVON × TANCAM initiative on the software, integration, documentation, networking, communications, leadership, and workflow coordination side.',
       highlights: [
-        'Refining digital twin telemetry and batch tooling tolerances for Design for Manufacturing (DFM) and pilot trials.',
-        'Developing and tuning upcoming predictive AI modules for real-time helmet sensor streams.',
-        'Bridging startup R&D at AIVON SOLUTIONS with industrial simulation workflows in the 3DEXPERIENCE Lab.',
+        'Handling software development, Python/Firebase data integration, and application-side workflows.',
+        'Authoring technical documentation, coordinating cross-functional team workflows, and supporting operational execution.',
+        'Managing partner networking, communications, and leadership coordination across AIVON SOLUTIONS and TANCAM.',
       ],
-      tags: ['3DEXPERIENCE Lab', '3D Modeling', 'Thermal Simulation', 'Digital Twin'],
+      tags: ['AIVON × TANCAM', 'Software & Integration', 'Technical Docs', 'Comms & Leadership'],
     },
     {
       id: 'tnwise-2026',
@@ -57,11 +57,11 @@ const Gallery = ({ onBackHome }) => {
       details:
         'Team AIVON secured 4th Place / Special Prize and a Rs. 10,000 Innovation Award at TNWISE ’26 (hosted by TANCAM — a joint initiative by TIDCO and Dassault Systèmes — at Rajalakshmi Engineering College) for AIVON ShieldX, an AIoT smart helmet for real-time accident detection and emergency response.',
       highlights: [
-        'Contributed to hardware prototyping, ESP32 sensor integration, testing, and debugging.',
+        'Contributed to software integration, testing, debugging, documentation, and team coordination alongside hardware prototyping.',
         'Built sensor-to-application data handling with Python and Firebase for real-time emergency dispatch.',
         'Recognized among top engineering innovations for two-wheeler road safety.',
       ],
-      tags: ['AIVON ShieldX', 'ESP32', 'Firebase', 'TNWISE ’26'],
+      tags: ['AIVON ShieldX', 'Python & Firebase', 'Integration', 'TNWISE ’26'],
     },
     {
       id: 'ieee-leadership',

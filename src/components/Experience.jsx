@@ -13,7 +13,7 @@ const Experience = () => {
       location: 'Guindy, Tamil Nadu, India · Hybrid',
       date: 'Sep 2026 – Present',
       description:
-        'Supporting the AIVON × TANCAM initiative in the 3DEXPERIENCE Lab across POC validation (3D modeling, thermal simulation, and technical review). Assisting with Design for Manufacturing (DFM) and pilot trials by refining digital twin telemetry, batch tooling tolerances, and predictive AI modules.',
+        'Supporting the AIVON × TANCAM initiative primarily across software development, system integration, technical documentation, workflow coordination, networking, communications, and team leadership — assisting cross-functional pilot and operational execution.',
       icon: <FlaskConical size={18} />,
       current: true,
     },

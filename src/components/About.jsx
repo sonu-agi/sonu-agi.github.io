@@ -9,9 +9,9 @@ const About = () => {
   const [questIndex, setQuestIndex] = useState(0);
 
   const sideQuests = [
-    'Squinting at 3D thermal simulations & digital twins for AIVON ShieldX inside TANCAM.',
+    'Coordinating software, integration, docs, workflows, and comms for AIVON × TANCAM.',
     'Teaching a YOLO model to track basketballs faster than I can dribble one.',
-    'Testing whether ESP32 + Firebase still talks after three consecutive hardware rewires.',
+    'Testing whether Python + Firebase telemetry still behaves after three back-to-back workflow tweaks.',
     'Coordinating 250+ IEEE YESIST12 ambassadors across 40+ countries & plotting outreach campaigns.',
     'Editing the JIT IEEE Monthly Newsletter while pretending my sleep schedule is normal.',
     'Making myself vanish on camera with OpenCV HSV color masks just because I can.',
@@ -39,8 +39,8 @@ const About = () => {
       items: ['MySQL', 'MongoDB', 'Firebase', 'ESP32', 'NodeMCU / ESP8266', 'Microcontrollers', 'Sensors', 'Node-RED'],
     },
     {
-      category: 'Tools & Leadership',
-      items: ['Git & GitHub', 'Power BI', '3DEXPERIENCE Lab', 'Project Management', 'Technical Documentation', 'Communication'],
+      category: 'Tools, Workflows & Leadership',
+      items: ['Git & GitHub', 'Power BI', 'System Integration', 'Workflow Coordination', 'Technical Documentation', 'Networking & Comms', 'Project Management'],
     },
   ];
 
@@ -108,10 +108,10 @@ const About = () => {
             </p>
             <p>
               One week I&apos;m vanishing on webcam with an OpenCV <strong>InvisiCloak</strong> or
-              teaching smart drones to track basketballs with YOLO; the next I&apos;m wiring ESP32
-              sensors into <strong>AIVON ShieldX</strong> smart helmets, winning{' '}
-              <strong>TNWISE &rsquo;26</strong>, and poking at 3D models, thermal simulations, and
-              digital twins in the <strong>TANCAM 3DEXPERIENCE Lab</strong> (after internships at{' '}
+              teaching smart drones to track basketballs with YOLO; the next I&apos;m handling
+              software, system integration, technical docs, workflows, networking, and comms for{' '}
+              <strong>AIVON &times; TANCAM</strong> and <strong>AIVON ShieldX</strong> (after
+              winning <strong>TNWISE &rsquo;26</strong> and surviving internships at{' '}
               <strong>MIT</strong>, <strong>USIM Malaysia</strong>, and <strong>JIT</strong>).
             </p>
             <p>

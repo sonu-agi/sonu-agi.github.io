@@ -60,7 +60,7 @@ const Achievements = () => {
       role: 'Co-Founder — Venture Pitching & Documentation',
       org: 'AIVON SOLUTIONS · Jan 2026 – Present',
       detail:
-        'Driving pitch decks, technical proposals, partner positioning, and POC validation with TANCAM 3DEXPERIENCE Lab.',
+        'Driving pitch decks, technical documentation, partner networking, communications, and workflow integration for the AIVON × TANCAM initiative.',
     },
     {
       role: 'Student Coordinator — Campus Clubs & Labs',

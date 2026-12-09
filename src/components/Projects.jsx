@@ -31,23 +31,23 @@ const Projects = () => {
     };
   }, [selectedProject]);
 
-  const categories = ['All', 'AI & Vision', 'AIoT & Hardware', 'Web & Systems'];
+  const categories = ['All', 'AI & Vision', 'AIoT & Systems', 'Web & Systems'];
 
   const projects = [
     {
       id: 'aivon-shieldx',
       title: 'AIVON ShieldX – AIoT Smart Helmet',
-      category: 'AIoT & Hardware',
+      category: 'AIoT & Systems',
       badge: "TNWISE '26 ₹10,000 Award",
       accent: 'rose',
       icon: Shield,
       summary:
-        'Sensor-based accident-detection and emergency-response smart helmet engineered with Team AIVON. Awarded Special Prize / 4th Place (Rs. 10,000) at TNWISE ’26 (hosted by TANCAM — TIDCO & Dassault Systèmes) and advancing through 3DEXPERIENCE Lab POC validation.',
-      tags: ['Python', 'ESP32', 'Sensors', 'Firebase', '3DEXPERIENCE'],
+        'Sensor-based accident-detection and emergency-response smart helmet built with Team AIVON. Awarded Special Prize / 4th Place (Rs. 10,000) at TNWISE ’26 (hosted by TANCAM — TIDCO & Dassault Systèmes), where I drive software, integration, docs, workflows, and comms.',
+      tags: ['Python', 'Firebase', 'System Integration', 'AIoT', 'Docs & Comms'],
       highlights: [
-        'Contributed to hardware prototyping, ESP32 sensor integration, testing, debugging, and sensor-to-application data handling with Python and Firebase.',
+        'Led software and application-side data handling (Python & Firebase), system integration, testing, and debugging alongside the hardware team.',
+        'Managed technical documentation, workflow coordination, networking, communications, and leadership support for the AIVON × TANCAM initiative.',
         'Secured Special Prize / 4th Place and Rs. 10,000 Innovation Award with Team AIVON at TNWISE ’26 (Rajalakshmi Engineering College, hosted by TANCAM).',
-        'Supporting AIVON × TANCAM pilot trials with 3D modeling, thermal simulation, digital twin telemetry, and batch tooling tolerances.',
       ],
       githubUrl: 'https://github.com/sonu-agi',
     },

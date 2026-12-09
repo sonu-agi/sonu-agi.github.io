@@ -53,15 +53,15 @@ const COMMANDS = {
   'sudo hire-sonal': [
     '[sudo] verifying candidate credentials...',
     '  ✓ AI/ML, YOLO, OpenCV & LangChain ........... PASS',
-    '  ✓ Embedded IoT (ESP32, NodeMCU, Node-RED) ... PASS',
-    '  ✓ TANCAM 3DEXPERIENCE + MIT + USIM .......... PASS',
-    '  ✓ Leadership & Marketing (250+ Ambassadors) . PASS',
+    '  ✓ Embedded & IoT Concepts (ESP32, NodeMCU, Node-RED) . PASS',
+    '  ✓ TANCAM (AIVON × TANCAM) + MIT + USIM ................. PASS',
+    '  ✓ Leadership, Docs & Marketing (250+ Ambassadors) ...... PASS',
     'Result: Ready to ship. Scroll to #contact or email sonalagnes.s@gmail.com!',
   ],
 };
 
 const CHAOS_ROLLS = [
-  'Side Quest Rolled: Debugging ESP32 helmet telemetry while pretending thermal simulations are totally chill.',
+  'Side Quest Rolled: Connecting AIVON × TANCAM software, docs, workflows, and comms without dropping a single thread.',
   'Side Quest Rolled: Turning an OpenCV color-mask script into a full Harry Potter InvisiCloak.',
   'Side Quest Rolled: Coordinating 250+ IEEE YESIST12 ambassadors across 40+ countries before 9 AM class.',
   'Side Quest Rolled: Fine-tuning YOLO on basketball footage and accidentally becoming a sports analyst.',
