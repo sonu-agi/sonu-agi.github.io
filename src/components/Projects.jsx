@@ -107,6 +107,23 @@ const Projects = () => {
       githubUrl: 'https://github.com/sonu-agi/CivicIntel-AI',
     },
     {
+      id: 'knn-manipulator',
+      title: 'Visualized KNN Manipulator – ML Playground',
+      category: 'AI & Vision',
+      badge: 'Live Demo • Interactive ML',
+      accent: 'sage',
+      icon: SlidersHorizontal,
+      summary:
+        'Interactive HTML5 Canvas playground built for ML beginners to manipulate data points, tune K (1–15), switch Euclidean vs. Manhattan distances, and inspect live K-Nearest Neighbors voting.',
+      tags: ['JavaScript', 'HTML5 Canvas', 'KNN', 'CSS'],
+      highlights: [
+        'Renders real-time decision boundary shading, Euclidean circles vs. Manhattan diamonds, and numbered neighbor lines.',
+        'Supports hover/pin query inspection, dragging or dropping Mage/Warrior/Archer points, and 4 built-in datasets including an Outlier Trap.',
+      ],
+      githubUrl: 'https://github.com/sonu-agi/K-Nearest-Neighbors',
+      demoUrl: 'https://sonu-agi.github.io/K-Nearest-Neighbors/',
+    },
+    {
       id: 'mini-project-qr-sort',
       title: 'Mini-project-qr-sort – Project Hub & QR Sorter',
       category: 'Web & Systems',
@@ -138,23 +155,6 @@ const Projects = () => {
         'Designed a live LinkedInPost previewer with media upload alongside Dashboard and Scheduler views.',
       ],
       githubUrl: 'https://github.com/sonu-agi/linkedin-poster',
-    },
-    {
-      id: 'knn-manipulator',
-      title: 'Visualized KNN Manipulator – ML Playground',
-      category: 'AI & Vision',
-      badge: 'Live Demo • Interactive ML',
-      accent: 'sage',
-      icon: SlidersHorizontal,
-      summary:
-        'Interactive HTML5 Canvas playground built for ML beginners to manipulate data points, tune K (1–15), switch Euclidean vs. Manhattan distances, and inspect live K-Nearest Neighbors voting.',
-      tags: ['JavaScript', 'HTML5 Canvas', 'KNN', 'CSS'],
-      highlights: [
-        'Renders real-time decision boundary shading, Euclidean circles vs. Manhattan diamonds, and numbered neighbor lines.',
-        'Supports hover/pin query inspection, dragging or dropping Mage/Warrior/Archer points, and 4 built-in datasets including an Outlier Trap.',
-      ],
-      githubUrl: 'https://github.com/sonu-agi/K-Nearest-Neighbors',
-      demoUrl: 'https://sonu-agi.github.io/K-Nearest-Neighbors/',
     },
     {
       id: 'jit-portals',

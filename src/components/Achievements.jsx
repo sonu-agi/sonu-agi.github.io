@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
-import { Trophy, Megaphone, BadgeCheck, Star } from 'lucide-react';
+import { Trophy, Megaphone, BadgeCheck, Star, ChevronDown, ChevronUp, ExternalLink } from 'lucide-react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import './Achievements.css';
 
 const Achievements = () => {
-  const [activeCertCategory, setActiveCertCategory] = useState('All');
-  const revealRef = useScrollReveal({ threshold: 0.08, triggerKey: activeCertCategory });
+  const [showAllCerts, setShowAllCerts] = useState(false);
+  const revealRef = useScrollReveal({ threshold: 0.08, triggerKey: showAllCerts });
 
   const awards = [
     {
@@ -76,165 +76,85 @@ const Achievements = () => {
     },
   ];
 
-  const certCategories = [
-    'All',
-    'AI, ML & Agents',
-    'Cloud, Data & Code',
-    'Space, Hardware & Cyber',
-    'Leadership & Venture',
-  ];
-
-  const certificates = [
-    {
-      title: 'Build a Document Retriever Search Engine with LangChain',
-      issuer: 'Analytics Vidhya',
-      date: 'Mar 2026',
-      category: 'AI, ML & Agents',
-    },
-    {
-      title: 'Building a Customized Newsletter AI Agent',
-      issuer: 'Analytics Vidhya',
-      date: 'Mar 2026',
-      category: 'AI, ML & Agents',
-    },
-    {
-      title: 'SMARTX – BotCraft: Building Intelligent AI Assistant',
-      issuer: 'JIT IEEE SB × IEEE Biometrics Council × Here & Now AI',
-      date: 'Nov 2025',
-      category: 'AI, ML & Agents',
-    },
-    {
-      title: 'N8N MasterClass Workshop',
-      issuer: 'ScholarPeak & NeverLearn',
-      date: 'Jul 2025',
-      category: 'AI, ML & Agents',
-    },
-    {
-      title: 'Intel Unnati AI / ML / DL Industrial Training',
-      issuer: 'Intel',
-      date: '2024',
-      category: 'AI, ML & Agents',
-    },
-    {
-      title: 'Machine Learning Training',
-      issuer: 'Internshala Trainings',
-      date: 'Dec 2024',
-      category: 'AI, ML & Agents',
-    },
-    {
-      title: 'Gen AI – SAWIT.AI Learnathon & Intro to ChatGPT',
-      issuer: 'HCL GUVI',
-      date: 'Oct 2024',
-      category: 'AI, ML & Agents',
-    },
-    {
-      title: 'AWS Cloud Practitioner Essentials',
-      issuer: 'Amazon Web Services (AWS)',
-      date: '2025',
-      category: 'Cloud, Data & Code',
-    },
-    {
-      title: 'Introduction to Programming Using Python',
-      issuer: 'Microsoft',
-      date: '2025',
-      category: 'Cloud, Data & Code',
-    },
-    {
-      title: 'Data Visualization Using Power BI',
-      issuer: 'IEEE',
-      date: '2024',
-      category: 'Cloud, Data & Code',
-    },
-    {
-      title: 'Python for Data Analytics',
-      issuer: 'Jeppiaar Institute of Technology',
-      date: 'Oct 2024',
-      category: 'Cloud, Data & Code',
-    },
-    {
-      title: 'SQL for Oracle Databases (Using Toad)',
-      issuer: 'Course Certificate',
-      date: '2025',
-      category: 'Cloud, Data & Code',
-    },
-    {
-      title: 'Data Analysis Using Excel & UI/UX for Beginners',
-      issuer: 'Course Certificates',
-      date: '2024',
-      category: 'Cloud, Data & Code',
-    },
-    {
-      title: 'Python, C & SQL Programming Basics',
-      issuer: 'Coding Track Certificates',
-      date: '2024 – 2025',
-      category: 'Cloud, Data & Code',
-    },
+  const featuredCertificates = [
     {
       title: 'ISRO START – Space Science & Technology Awareness (19.5 hrs)',
       issuer: 'ISRO / IIRS Dehradun',
       date: 'Feb 2025',
-      category: 'Space, Hardware & Cyber',
-    },
-    {
-      title: 'IoT Intern Trainee Certification',
-      issuer: 'Madras Institute of Technology (MIT)',
-      date: 'Jun 2026',
-      category: 'Space, Hardware & Cyber',
-    },
-    {
-      title: 'Paper Presentation & PCB Digital Workshop (Takshashila 2025)',
-      issuer: 'Chennai Institute of Technology (CIT)',
-      date: 'Feb 2025',
-      category: 'Space, Hardware & Cyber',
-    },
-    {
-      title: 'IEEEXtreme 19.0 Programming Competition',
-      issuer: 'IEEE (Team Brainiacs)',
-      date: 'Oct 2025',
-      category: 'Space, Hardware & Cyber',
-    },
-    {
-      title: 'CyberSecurity MasterClass, Encryption Basics & Cyber Security',
-      issuer: 'Masterclass & Security Modules',
-      date: '2024 – 2025',
-      category: 'Space, Hardware & Cyber',
-    },
-    {
-      title: 'Innovation Ambassador Program Training',
-      issuer: 'Innovation Ambassador Program',
-      date: 'Certified',
-      category: 'Leadership & Venture',
+      tag: 'Space & STEM',
     },
     {
       title: 'Ignite India Certified Practice Venture (42 hrs)',
       issuer: 'Wadhwani Global Entrepreneur',
       date: 'Apr 2026',
-      category: 'Leadership & Venture',
+      tag: 'Venture',
     },
     {
-      title: 'Seminar on Leadership Development (TECHX JIT Madras)',
-      issuer: 'IEEE CS SYP & JIT IEEE SB',
-      date: 'Sep 2024',
-      category: 'Leadership & Venture',
-    },
-    {
-      title: 'Writing and Publication Workshop',
-      issuer: 'JIT IEEE Student Branch',
+      title: 'AWS Cloud Practitioner Essentials',
+      issuer: 'Amazon Web Services (AWS)',
       date: '2025',
-      category: 'Leadership & Venture',
+      tag: 'Cloud',
     },
     {
-      title: 'USIM International Technology Bootcamp',
-      issuer: 'Universiti Sains Islam Malaysia',
-      date: 'Jun 2025',
-      category: 'Leadership & Venture',
+      title: 'Innovation Ambassador Program Training',
+      issuer: 'Innovation Ambassador Program',
+      date: 'Certified',
+      tag: 'Leadership',
+    },
+    {
+      title: 'IoT Intern Trainee Certification',
+      issuer: 'Madras Institute of Technology (MIT)',
+      date: 'Jun 2026',
+      tag: 'Embedded & IoT',
+    },
+    {
+      title: 'Build a Document Retriever Search Engine with LangChain',
+      issuer: 'Analytics Vidhya',
+      date: 'Mar 2026',
+      tag: 'AI & Agents',
     },
   ];
 
-  const visibleCertificates =
-    activeCertCategory === 'All'
-      ? certificates
-      : certificates.filter((c) => c.category === activeCertCategory);
+  const archiveGroups = [
+    {
+      group: 'AI, ML & Automation',
+      items: [
+        { title: 'Building a Customized Newsletter AI Agent', meta: 'Analytics Vidhya · Mar 2026' },
+        { title: 'SMARTX – BotCraft: Building Intelligent AI Assistant', meta: 'JIT IEEE SB × IEEE Biometrics × Here & Now AI · Nov 2025' },
+        { title: 'N8N MasterClass Workshop', meta: 'ScholarPeak & NeverLearn · Jul 2025' },
+        { title: 'Intel Unnati AI / ML / DL Industrial Training', meta: 'Intel · 2024' },
+        { title: 'Machine Learning Training', meta: 'Internshala Trainings · Dec 2024' },
+        { title: 'Gen AI – SAWIT.AI Learnathon & Intro to ChatGPT', meta: 'HCL GUVI · Oct 2024' },
+      ],
+    },
+    {
+      group: 'Cloud, Data & Software',
+      items: [
+        { title: 'Introduction to Programming Using Python', meta: 'Microsoft · 2025' },
+        { title: 'Data Visualization Using Power BI', meta: 'IEEE · 2024' },
+        { title: 'Python for Data Analytics', meta: 'Jeppiaar Institute of Technology · Oct 2024' },
+        { title: 'SQL for Oracle Databases (Using Toad)', meta: 'Course Certificate · 2025' },
+        { title: 'Data Analysis Using Excel & UI/UX for Beginners', meta: 'Course Certificates · 2024' },
+        { title: 'Python, C & SQL Programming Basics', meta: 'Coding Track Certificates · 2024 – 2025' },
+      ],
+    },
+    {
+      group: 'Engineering, Competitions & Security',
+      items: [
+        { title: 'IEEEXtreme 19.0 Programming Competition', meta: 'IEEE (Team Brainiacs) · Oct 2025' },
+        { title: 'Paper Presentation & PCB Digital Workshop (Takshashila 2025)', meta: 'Chennai Institute of Technology · Feb 2025' },
+        { title: 'CyberSecurity MasterClass, Encryption Basics & Cyber Security', meta: 'Security Modules · 2024 – 2025' },
+      ],
+    },
+    {
+      group: 'Leadership & International Programs',
+      items: [
+        { title: 'USIM International Technology Bootcamp', meta: 'Universiti Sains Islam Malaysia · Jun 2025' },
+        { title: 'Seminar on Leadership Development (TECHX JIT Madras)', meta: 'IEEE CS SYP & JIT IEEE SB · Sep 2024' },
+        { title: 'Writing and Publication Workshop', meta: 'JIT IEEE Student Branch · 2025' },
+      ],
+    },
+  ];
 
   return (
     <section className="section achievements-section" id="achievements" ref={revealRef}>
@@ -293,28 +213,30 @@ const Achievements = () => {
           <div className="certifications-top-row">
             <div className="certifications-header">
               <BadgeCheck size={20} />
-              <h3>Certificate Vault (24 Highlighted from 35+ Earned)</h3>
+              <h3>Selected Certifications &amp; Credentials</h3>
             </div>
-            <div className="cert-filters" role="tablist" aria-label="Filter certificates">
-              {certCategories.map((cat) => (
-                <button
-                  key={cat}
-                  role="tab"
-                  aria-selected={activeCertCategory === cat}
-                  className={`cert-filter-btn ${activeCertCategory === cat ? 'active' : ''}`}
-                  onClick={() => setActiveCertCategory(cat)}
-                >
-                  {cat}
-                </button>
-              ))}
+            <div className="cert-header-actions">
+              <span className="cert-summary-pill">6 Featured · 35+ Completed</span>
+              <a
+                href="https://www.linkedin.com/in/sonal-agnes/details/certifications/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cert-verify-link"
+              >
+                <span>LinkedIn Credentials</span>
+                <ExternalLink size={13} />
+              </a>
             </div>
           </div>
 
           <div className="cert-vault-grid">
-            {visibleCertificates.map((cert) => (
+            {featuredCertificates.map((cert) => (
               <div key={cert.title} className="cert-vault-card">
                 <div className="cert-vault-top">
-                  <Star size={14} className="cert-star" />
+                  <span className="cert-tag-pill">
+                    <Star size={12} className="cert-star" />
+                    <span>{cert.tag}</span>
+                  </span>
                   <span className="cert-date">{cert.date}</span>
                 </div>
                 <div className="cert-vault-title">{cert.title}</div>
@@ -322,6 +244,39 @@ const Achievements = () => {
               </div>
             ))}
           </div>
+
+          <div className="cert-archive-footer">
+            <span className="cert-archive-note">
+              Showing high-signal credentials · 18 specialized courses &amp; workshops archived below.
+            </span>
+            <button
+              type="button"
+              className="cert-archive-toggle-btn"
+              onClick={() => setShowAllCerts((prev) => !prev)}
+              aria-expanded={showAllCerts}
+            >
+              <span>{showAllCerts ? 'Hide Complete Archive' : 'View Complete Archive (18)'}</span>
+              {showAllCerts ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
+            </button>
+          </div>
+
+          {showAllCerts && (
+            <div className="cert-archive-grid">
+              {archiveGroups.map((group) => (
+                <div key={group.group} className="cert-archive-group">
+                  <h4 className="cert-archive-group-title">{group.group}</h4>
+                  <ul className="cert-archive-list">
+                    {group.items.map((item) => (
+                      <li key={item.title} className="cert-archive-item">
+                        <span className="cert-archive-item-title">{item.title}</span>
+                        <span className="cert-archive-item-meta">{item.meta}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          )}
         </div>
       </div>
     </section>
