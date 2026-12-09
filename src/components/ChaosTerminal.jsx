@@ -30,11 +30,12 @@ const COMMANDS = {
   ],
   projects: [
     'Selected Engineering Builds:',
-    '  [1] AIVON ShieldX — ESP32 + Firebase smart helmet (TNWISE ’26 Special Prize / 4th Place)',
-    '  [2] Basketball Drone Analytics — YOLO + OpenCV tracking (SCIMIT ’25 3rd Place)',
-    '  [3] InvisiCloak — Real-time OpenCV HSV background invisibility effect',
-    '  [4] Institutional Web Portals — Transport & campus info systems @ JIT',
-    '  [5] Autonomous Logistics Nav — Route optimization & telemetry algorithms',
+    '  [1] AIVON ShieldX — Python + Firebase smart helmet system (TNWISE ’26 Special Prize / 4th Place)',
+    '  [2] Neerva Vision — YOLOv11 + BoT-SORT + PyTorch LSTM edge drowning-detection pipeline',
+    '  [3] CivicIntel AI — FastAPI + Next.js + Random Forest + Leaflet civic analytics platform',
+    '  [4] Basketball Drone Analytics — YOLO + OpenCV tracking (SCIMIT ’25 3rd Place)',
+    '  [5] Mini-project-qr-sort — React/TS academic project hub & QR sharing (public on GitHub)',
+    '  [6] Institutional Web Portals — Transport & campus info systems @ JIT',
   ],
   certs: [
     'Certificate Vault Highlights (35+ earned across Sem 1–5):',
@@ -62,7 +63,7 @@ const COMMANDS = {
 
 const CHAOS_ROLLS = [
   'Side Quest Rolled: Connecting AIVON × TANCAM software, docs, workflows, and comms without dropping a single thread.',
-  'Side Quest Rolled: Turning an OpenCV color-mask script into a full Harry Potter InvisiCloak.',
+  'Side Quest Rolled: Running YOLOv11 + BoT-SORT + LSTM sequence analysis on water feeds in Neerva Vision.',
   'Side Quest Rolled: Coordinating 250+ IEEE YESIST12 ambassadors across 40+ countries before 9 AM class.',
   'Side Quest Rolled: Fine-tuning YOLO on basketball footage and accidentally becoming a sports analyst.',
   'Side Quest Rolled: Editing the JIT IEEE Monthly Newsletter while building LangChain RAG agents.',

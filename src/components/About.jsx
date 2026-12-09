@@ -10,11 +10,11 @@ const About = () => {
 
   const sideQuests = [
     'Coordinating software, integration, docs, workflows, and comms for AIVON × TANCAM.',
+    'Training YOLOv11 + PyTorch LSTM pipelines so Neerva Vision spots water distress faster.',
     'Teaching a YOLO model to track basketballs faster than I can dribble one.',
     'Testing whether Python + Firebase telemetry still behaves after three back-to-back workflow tweaks.',
     'Coordinating 250+ IEEE YESIST12 ambassadors across 40+ countries & plotting outreach campaigns.',
     'Editing the JIT IEEE Monthly Newsletter while pretending my sleep schedule is normal.',
-    'Making myself vanish on camera with OpenCV HSV color masks just because I can.',
   ];
 
   const rollQuest = () => {
@@ -107,11 +107,12 @@ const About = () => {
               <strong>IoT</strong>, and <strong>Web</strong> builds.
             </p>
             <p>
-              One week I&apos;m vanishing on webcam with an OpenCV <strong>InvisiCloak</strong> or
-              teaching smart drones to track basketballs with YOLO; the next I&apos;m handling
-              software, system integration, technical docs, workflows, networking, and comms for{' '}
-              <strong>AIVON &times; TANCAM</strong> and <strong>AIVON ShieldX</strong> (after
-              winning <strong>TNWISE &rsquo;26</strong> and surviving internships at{' '}
+              One week I&apos;m building edge AI drowning-detection pipelines in{' '}
+              <strong>Neerva Vision</strong> or teaching smart drones to track basketballs with
+              YOLO; the next I&apos;m shipping civic analytics in <strong>CivicIntel AI</strong> or
+              handling software, system integration, technical docs, workflows, networking, and
+              comms for <strong>AIVON &times; TANCAM</strong> and <strong>AIVON ShieldX</strong>{' '}
+              (after winning <strong>TNWISE &rsquo;26</strong> and surviving internships at{' '}
               <strong>MIT</strong>, <strong>USIM Malaysia</strong>, and <strong>JIT</strong>).
             </p>
             <p>

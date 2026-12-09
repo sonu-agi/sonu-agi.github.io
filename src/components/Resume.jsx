@@ -168,11 +168,21 @@ const Resume = ({ isOpen, onClose }) => {
 
           <div className="resume-item">
             <div className="resume-item-header">
-              <span className="resume-company">InvisiCloak – Real-Time Computer Vision Effect</span>
-              <span className="resume-date">Python | OpenCV</span>
+              <span className="resume-company">Neerva Vision – Edge AI Drowning Detection System</span>
+              <span className="resume-date">Python | YOLOv11 | PyTorch LSTM | OpenCV | Firebase</span>
             </div>
             <ul className="resume-list">
-              <li>Implemented a real-time image-processing effect using background capture, target-color segmentation, and frame replacement.</li>
+              <li>Built a real-time water rescue CV pipeline using OpenCV (LAB-CLAHE), fine-tuned YOLOv11 + BoT-SORT tracking, a 30-frame PyTorch LSTM behavior classifier, and Firebase Cloud Messaging alerts.</li>
+            </ul>
+          </div>
+
+          <div className="resume-item">
+            <div className="resume-item-header">
+              <span className="resume-company">CivicIntel AI – Smart Civic Analytics Platform</span>
+              <span className="resume-date">FastAPI | Next.js | Random Forest | Leaflet | Expo</span>
+            </div>
+            <ul className="resume-list">
+              <li>Engineered a multimodal civic grievance platform combining a FastAPI backend, scikit-learn Random Forest satisfaction predictor, Next.js + Leaflet hotspot dashboard, and React Native (Expo) mobile app.</li>
             </ul>
           </div>
 

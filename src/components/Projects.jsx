@@ -1,10 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import {
   Shield,
+  Waves,
   Eye,
-  Sparkles,
+  Building2,
+  QrCode,
   Globe,
-  Navigation,
   Github,
   Linkedin,
   ArrowUpRight,
@@ -49,14 +50,31 @@ const Projects = () => {
         'Managed technical documentation, workflow coordination, networking, communications, and leadership support for the AIVON × TANCAM initiative.',
         'Secured Special Prize / 4th Place and Rs. 10,000 Innovation Award with Team AIVON at TNWISE ’26 (Rajalakshmi Engineering College, hosted by TANCAM).',
       ],
-      githubUrl: 'https://github.com/sonu-agi',
+      githubUrl: null,
+    },
+    {
+      id: 'neerva-vision',
+      title: 'Neerva Vision – Edge AI Drowning Detection',
+      category: 'AI & Vision',
+      badge: 'Edge AI Water Rescue',
+      accent: 'blue',
+      icon: Waves,
+      summary:
+        'Real-time Edge AI computer vision pipeline for autonomous water rescue: combines OpenCV LAB-CLAHE preprocessing, fine-tuned YOLOv11 + BoT-SORT tracking, PyTorch LSTM temporal sequence analysis, and Firebase Cloud Messaging alerts.',
+      tags: ['Python', 'YOLOv11', 'PyTorch LSTM', 'OpenCV', 'Firebase FCM'],
+      highlights: [
+        'Preprocesses water video feeds with Gaussian noise reduction and LAB-space CLAHE normalization for glare and low-light robustness.',
+        'Pairs custom fine-tuned YOLOv11 weights (drowning_best.pt) and BoT-SORT tracking with a 30-frame PyTorch LSTM sequence classifier.',
+        'Dispatches emergency lifeguard notifications via Firebase Cloud Messaging and local coordinates to an autonomous rescue buoy.',
+      ],
+      githubUrl: null,
     },
     {
       id: 'basketball-analytics',
       title: 'AI-Driven Smart Drones – Basketball Analytics',
       category: 'AI & Vision',
       badge: "3rd Place • SCIMIT '25",
-      accent: 'blue',
+      accent: 'sage',
       icon: Eye,
       summary:
         'Computer vision pipeline built to detect players and the ball from recorded footage and live feeds for tactical performance insights and event analysis.',
@@ -66,30 +84,48 @@ const Projects = () => {
         'Tuned inference parameters for real-time player and ball tracking across recorded video and live feeds.',
         "Awarded 3rd Place at the SCIMIT '25 Project Expo for technical execution and applied sports analytics.",
       ],
-      githubUrl: 'https://github.com/sonu-agi',
+      githubUrl: null,
     },
     {
-      id: 'invisicloak',
-      title: 'InvisiCloak – Real-Time Computer Vision Effect',
+      id: 'civicintel-ai',
+      title: 'CivicIntel AI – Smart Civic Analytics Platform',
       category: 'AI & Vision',
-      badge: 'Computer Vision',
-      accent: 'sage',
-      icon: Sparkles,
+      badge: 'Full-Stack AI Platform',
+      accent: 'rose',
+      icon: Building2,
       summary:
-        'Real-time image-processing effect implementing background capture, target-color segmentation, morphological refinement, and dynamic frame replacement.',
-      tags: ['Python', 'OpenCV', 'HSV Segmentation'],
+        'Multimodal civic intelligence platform uniting a FastAPI + scikit-learn Random Forest grievance predictor, a Next.js geospatial hotspot dashboard (Recharts & Leaflet), an Expo citizen app, and an AI image-routing pipeline.',
+      tags: ['FastAPI', 'Next.js', 'Random Forest', 'Leaflet', 'React Native'],
       highlights: [
-        'Captured clean static background frames and segmented target-color regions in HSV color space.',
-        'Applied noise filtering and dynamic masking for smooth real-time frame replacement.',
+        'Trained a scikit-learn Random Forest classifier (bmc_model.py) on municipal grievance datasets to predict citizen satisfaction outcomes.',
+        'Built an interactive Next.js + TypeScript admin dashboard featuring Recharts analytics, Leaflet hotspot maps, and report workflows.',
+        'Integrated Firebase Firestore and a React Native (Expo) citizen app scaffold alongside a FastAPI image-triage prototype.',
       ],
-      githubUrl: 'https://github.com/sonu-agi',
+      githubUrl: null,
+    },
+    {
+      id: 'mini-project-qr-sort',
+      title: 'Mini-project-qr-sort – Project Hub & QR Sorter',
+      category: 'Web & Systems',
+      badge: 'Public Repo • Open Source',
+      accent: 'blue',
+      icon: QrCode,
+      summary:
+        'TypeScript and React academic project portal with multi-criteria filtering, instant QR code generation for sharing project submissions, document linking, and Gemini-powered idea assistance.',
+      tags: ['React', 'TypeScript', 'qrcode.react', 'Gemini AI', 'Vite'],
+      highlights: [
+        'Implemented multi-dimensional filtering and sorting across year, department, category, and keywords.',
+        'Integrated instant QR code sharing modals (qrcode.react) and floating QR utilities for showcase booths.',
+        'Added Gemini-backed project idea generation and interactive chatbot support.',
+      ],
+      githubUrl: 'https://github.com/sonu-agi/Mini-project-qr-sort',
     },
     {
       id: 'jit-portals',
       title: 'Institutional Web Applications & Portals',
       category: 'Web & Systems',
       badge: 'JIT Production Web',
-      accent: 'blue',
+      accent: 'sage',
       icon: Globe,
       summary:
         'Institutional transportation and campus information web applications and portals engineered during the Jeppiaar Institute of Technology project internship.',
@@ -98,23 +134,7 @@ const Projects = () => {
         'Developed institutional web applications and portals, including transportation-related and campus information systems, using HTML, CSS, and JavaScript.',
         'Supported end-to-end delivery from UI design through testing and deployment.',
       ],
-      githubUrl: 'https://github.com/sonu-agi',
-    },
-    {
-      id: 'autonomous-logistics',
-      title: 'AI Navigation Software for Autonomous Logistics',
-      category: 'AI & Vision',
-      badge: 'Autonomous Systems',
-      accent: 'sage',
-      icon: Navigation,
-      summary:
-        'AI-driven autonomous navigation algorithms and route optimization models for last-mile logistics with predictive analytics and telemetry tracking.',
-      tags: ['Computer Vision', 'Machine Learning', 'Telemetry'],
-      highlights: [
-        'Designed route optimization and obstacle-aware navigation logic for autonomous last-mile delivery.',
-        'Integrated telemetry monitoring and failsafe tracking pipelines.',
-      ],
-      githubUrl: 'https://github.com/sonu-agi',
+      githubUrl: null,
     },
   ];
 
@@ -133,7 +153,7 @@ const Projects = () => {
           <span className="section-eyebrow">Selected Works</span>
           <h2 className="text-h2">Projects &amp; Engineering Builds</h2>
           <p className="text-subtitle max-w-2xl mx-auto">
-            Intelligent systems spanning Computer Vision, AIoT wearables, embedded telemetry, and web platforms.
+            Flagship systems across Edge AI &amp; Computer Vision, AIoT wearables, civic analytics, and web platforms.
           </p>
 
           <div className="project-filters" role="tablist" aria-label="Filter projects by category">
@@ -188,15 +208,17 @@ const Projects = () => {
                     <span>Case Study</span>
                     <ArrowUpRight size={16} />
                   </button>
-                  <a
-                    href={project.githubUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="project-github-link"
-                    aria-label={`View ${project.title} on GitHub`}
-                  >
-                    <Github size={18} />
-                  </a>
+                  {project.githubUrl && (
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="project-github-link"
+                      aria-label={`View ${project.title} on GitHub`}
+                    >
+                      <Github size={18} />
+                    </a>
+                  )}
                 </div>
               </article>
             );
@@ -207,7 +229,7 @@ const Projects = () => {
           <div>
             <h3>Explore Code &amp; Connect Online</h3>
             <p>
-              Browse projects at <strong>github.com/sonu-agi</strong> or connect with me on{' '}
+              Browse public repos at <strong>github.com/sonu-agi</strong> or connect with me on{' '}
               <strong>www.linkedin.com/in/sonal-agnes</strong>.
             </p>
           </div>
@@ -280,15 +302,27 @@ const Projects = () => {
             </div>
 
             <div className="project-modal-footer">
-              <a
-                href={selectedProject.githubUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-primary"
-              >
-                <Github size={17} />
-                <span>View on GitHub</span>
-              </a>
+              {selectedProject.githubUrl ? (
+                <a
+                  href={selectedProject.githubUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary"
+                >
+                  <Github size={17} />
+                  <span>View Repository</span>
+                </a>
+              ) : (
+                <a
+                  href="https://github.com/sonu-agi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary glass glass-hover"
+                >
+                  <Github size={17} />
+                  <span>GitHub Profile (Repo Private / Prepping)</span>
+                </a>
+              )}
             </div>
           </div>
         </div>
