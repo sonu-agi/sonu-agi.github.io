@@ -35,7 +35,8 @@ const COMMANDS = {
     '  [3] CivicIntel AI — FastAPI + Next.js + Random Forest + Leaflet civic analytics platform',
     '  [4] Basketball Drone Analytics — YOLO + OpenCV tracking (SCIMIT ’25 3rd Place)',
     '  [5] Mini-project-qr-sort — React/TS academic project hub & QR sharing (public on GitHub)',
-    '  [6] Institutional Web Portals — Transport & campus info systems @ JIT',
+    '  [6] LinkedIn Poster — React 19 + Gemini AI post creator & scheduler (public on GitHub)',
+    '  [7] Institutional Web Portals — Transport & campus info systems @ JIT',
   ],
   certs: [
     'Certificate Vault Highlights (35+ earned across Sem 1–5):',

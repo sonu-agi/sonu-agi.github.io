@@ -5,6 +5,7 @@ import {
   Eye,
   Building2,
   QrCode,
+  PenLine,
   Globe,
   Github,
   Linkedin,
@@ -56,7 +57,7 @@ const Projects = () => {
       id: 'neerva-vision',
       title: 'Neerva Vision – Edge AI Drowning Detection',
       category: 'AI & Vision',
-      badge: 'Edge AI Water Rescue',
+      badge: 'Public Repo • Edge AI',
       accent: 'blue',
       icon: Waves,
       summary:
@@ -67,7 +68,7 @@ const Projects = () => {
         'Pairs custom fine-tuned YOLOv11 weights (drowning_best.pt) and BoT-SORT tracking with a 30-frame PyTorch LSTM sequence classifier.',
         'Dispatches emergency lifeguard notifications via Firebase Cloud Messaging and local coordinates to an autonomous rescue buoy.',
       ],
-      githubUrl: null,
+      githubUrl: 'https://github.com/sonu-agi/Neerva-vision',
     },
     {
       id: 'basketball-analytics',
@@ -90,7 +91,7 @@ const Projects = () => {
       id: 'civicintel-ai',
       title: 'CivicIntel AI – Smart Civic Analytics Platform',
       category: 'AI & Vision',
-      badge: 'Full-Stack AI Platform',
+      badge: 'Public Repo • Full-Stack AI',
       accent: 'rose',
       icon: Building2,
       summary:
@@ -101,7 +102,7 @@ const Projects = () => {
         'Built an interactive Next.js + TypeScript admin dashboard featuring Recharts analytics, Leaflet hotspot maps, and report workflows.',
         'Integrated Firebase Firestore and a React Native (Expo) citizen app scaffold alongside a FastAPI image-triage prototype.',
       ],
-      githubUrl: null,
+      githubUrl: 'https://github.com/sonu-agi/CivicIntel-AI',
     },
     {
       id: 'mini-project-qr-sort',
@@ -119,6 +120,22 @@ const Projects = () => {
         'Added Gemini-backed project idea generation and interactive chatbot support.',
       ],
       githubUrl: 'https://github.com/sonu-agi/Mini-project-qr-sort',
+    },
+    {
+      id: 'linkedin-poster',
+      title: 'LinkedIn Poster – AI Content & Scheduler',
+      category: 'Web & Systems',
+      badge: 'Public Repo • Gemini AI',
+      accent: 'rose',
+      icon: PenLine,
+      summary:
+        'React 19 + TypeScript content studio using Gemini 1.5 Flash to draft LinkedIn posts from a topic, refine them across tone modes (Detailed, Punchy, Thought-Leader), preview media, and schedule posts.',
+      tags: ['React 19', 'TypeScript', 'Framer Motion', 'Gemini AI', 'Vite'],
+      highlights: [
+        'Built AI topic-to-post generation and multi-vibe rewriting workflows powered by @google/generative-ai.',
+        'Designed a live LinkedInPost previewer with media upload alongside Dashboard and Scheduler views.',
+      ],
+      githubUrl: 'https://github.com/sonu-agi/linkedin-poster',
     },
     {
       id: 'jit-portals',
@@ -320,7 +337,7 @@ const Projects = () => {
                   className="btn-secondary glass glass-hover"
                 >
                   <Github size={17} />
-                  <span>GitHub Profile (Repo Private / Prepping)</span>
+                  <span>Visit GitHub Profile</span>
                 </a>
               )}
             </div>
