@@ -204,6 +204,14 @@
 }
 
 @media print {
+  @page {
+    margin: 0.4in;
+  }
+
+  .app-container > *:not(.resume-modal-overlay) {
+    display: none !important;
+  }
+
   body * {
     visibility: hidden;
   }

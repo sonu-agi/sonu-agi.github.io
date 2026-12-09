@@ -9,6 +9,7 @@ const COMMANDS = {
     '  leadership       — IEEE, clubs & marketing impact',
     '  projects         — what I actually built',
     '  certs            — highlights from 35+ certificates',
+    '  demos            — live interactive playgrounds & flagship repos',
     '  chaos            — roll a random real-life side quest',
     '  links            — GitHub, LinkedIn & email',
     '  sudo hire-sonal  — run recruiter eligibility check',
@@ -41,13 +42,22 @@ const COMMANDS = {
     '  [8] Institutional Web Portals — Transport & campus info systems @ JIT',
   ],
   certs: [
-    'Certificate Vault Highlights (35+ earned across Sem 1–5):',
+    'Certificate Vault Highlights (35+ earned across Sem 1–4):',
     '  • ISRO START (Space Science & Tech, 19.5 hrs) — ISRO / IIRS Dehradun',
     '  • Ignite India Certified Practice Venture (42 hrs) — Wadhwani Foundation',
+    '  • Innovation Ambassador Program Training — Certified',
     '  • LangChain Document Retriever & Newsletter AI Agent — Analytics Vidhya',
     '  • SMARTX BotCraft AI Assistant — JIT IEEE SB × IEEE Biometrics × Here & Now AI',
-    '  • IEEEXtreme 19.0 (Team Brainiacs, +19,000 participants) — IEEE',
+    '  • IEEEXtreme 19.0 (Team Brainiacs, 19,000+ participants) — IEEE',
     '  • AWS Cloud Practitioner Essentials, Microsoft Python, Intel AI/ML & n8n MasterClass',
+  ],
+  demos: [
+    'Interactive Demos & Public Repositories:',
+    '  • Live KNN Manipulator → https://sonu-agi.github.io/K-Nearest-Neighbors/',
+    '  • Neerva Vision (YOLOv11 + LSTM) → https://github.com/sonu-agi/Neerva-vision',
+    '  • CivicIntel AI (FastAPI + Next.js) → https://github.com/sonu-agi/CivicIntel-AI',
+    '  • LinkedIn Poster (React 19 + Gemini) → https://github.com/sonu-agi/linkedin-poster',
+    '  • Mini-project-qr-sort → https://github.com/sonu-agi/Mini-project-qr-sort',
   ],
   links: [
     'GitHub     → https://github.com/sonu-agi',
@@ -145,7 +155,7 @@ const ChaosTerminal = ({ isOpen, onClose }) => {
     setInput('');
   };
 
-  const quickCommands = ['whoami', 'leadership', 'projects', 'certs', 'chaos', 'sudo hire-sonal'];
+  const quickCommands = ['whoami', 'leadership', 'projects', 'demos', 'certs', 'chaos', 'sudo hire-sonal'];
 
   return (
     <div
