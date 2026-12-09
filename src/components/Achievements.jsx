@@ -39,10 +39,10 @@ const Achievements = () => {
 
   const leadershipAndMarketing = [
     {
-      role: 'Ambassador Co-Lead — Global Outreach & Campaigns',
+      role: 'Ambassador Co-Lead — Outreach & Campaigns',
       org: 'IEEE YESIST12 · Jan 2026 – Nov 2026',
       detail:
-        'Co-led international marketing campaigns, ambassador onboarding, and cross-regional outreach for 250+ ambassadors across 40+ countries.',
+        'Supported outreach campaigns, ambassador onboarding, and community participation for IEEE YESIST12 2026.',
     },
     {
       role: 'Editor-in-Chief — Content & Editorial Marketing',

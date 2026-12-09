@@ -13,7 +13,7 @@ const About = () => {
     'Training YOLOv11 + PyTorch LSTM pipelines so Neerva Vision spots water distress faster.',
     'Teaching a YOLO model to track basketballs faster than I can dribble one.',
     'Testing whether Python + Firebase telemetry still behaves after three back-to-back workflow tweaks.',
-    'Coordinating 250+ IEEE YESIST12 ambassadors across 40+ countries & plotting outreach campaigns.',
+    'Planning JIT IEEE SB & SSIT workshops while coordinating Linguabridge Club sessions.',
     'Editing the JIT IEEE Monthly Newsletter while pretending my sleep schedule is normal.',
   ];
 
@@ -116,11 +116,10 @@ const About = () => {
               <strong>MIT</strong>, <strong>USIM Malaysia</strong>, and <strong>JIT</strong>).
             </p>
             <p>
-              Because having free time sounded suspicious, I also ended up co-leading 250+ global
-              ambassadors at <strong>IEEE YESIST12</strong>, Vice-Chairing both{' '}
+              Because having free time sounded suspicious, I also ended up Vice-Chairing both{' '}
               <strong>JIT IEEE SB &amp; SSIT</strong>, editing the{' '}
-              <strong>IEEE Monthly Newsletter</strong>, and coordinating campus clubs — juggling ten
-              things at once and pretending it was all part of a calm master plan.
+              <strong>IEEE Monthly Newsletter</strong>, and coordinating campus clubs &amp; outreach
+              — juggling ten things at once and pretending it was all part of a calm master plan.
             </p>
           </div>
 

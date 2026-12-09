@@ -22,9 +22,9 @@ const COMMANDS = {
   ],
   leadership: [
     'Leadership, Marketing & Community Highlights:',
-    '  • Ambassador Co-Lead @ IEEE YESIST12 (2026) — global outreach & campaigns across 250+ ambassadors in 40+ countries',
     '  • Vice-Chair @ JIT IEEE Student Branch (Jan 2026–Present) & JIT IEEE SSIT Chapter (Aug 2025–Present)',
     '  • Editor-in-Chief @ JIT IEEE Monthly Newsletter Editorial Board (Oct 2025–Present) — editorial & content marketing',
+    '  • Ambassador Co-Lead @ IEEE YESIST12 (2026) — student outreach & community campaigns',
     '  • Student Coordinator @ Linguabridge Club & Intel Unnati Data-Centric Lab',
     '  • Co-Founder @ AIVON SOLUTIONS — pitching, docs & TNWISE ’26 Rs. 10,000 win',
   ],
@@ -56,7 +56,7 @@ const COMMANDS = {
     '  ✓ AI/ML, YOLO, OpenCV & LangChain ........... PASS',
     '  ✓ Embedded & IoT Concepts (ESP32, NodeMCU, Node-RED) . PASS',
     '  ✓ TANCAM (AIVON × TANCAM) + MIT + USIM ................. PASS',
-    '  ✓ Leadership, Docs & Marketing (250+ Ambassadors) ...... PASS',
+    '  ✓ Leadership, Docs & Marketing (IEEE & Clubs) .......... PASS',
     'Result: Ready to ship. Scroll to #contact or email sonalagnes.s@gmail.com!',
   ],
 };
@@ -64,7 +64,7 @@ const COMMANDS = {
 const CHAOS_ROLLS = [
   'Side Quest Rolled: Connecting AIVON × TANCAM software, docs, workflows, and comms without dropping a single thread.',
   'Side Quest Rolled: Running YOLOv11 + BoT-SORT + LSTM sequence analysis on water feeds in Neerva Vision.',
-  'Side Quest Rolled: Coordinating 250+ IEEE YESIST12 ambassadors across 40+ countries before 9 AM class.',
+  'Side Quest Rolled: Planning JIT IEEE SB & SSIT workshops while keeping Linguabridge Club rolling.',
   'Side Quest Rolled: Fine-tuning YOLO on basketball footage and accidentally becoming a sports analyst.',
   'Side Quest Rolled: Editing the JIT IEEE Monthly Newsletter while building LangChain RAG agents.',
 ];

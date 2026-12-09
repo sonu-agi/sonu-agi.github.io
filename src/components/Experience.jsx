@@ -60,7 +60,7 @@ const Experience = () => {
       location: 'Remote / Global',
       date: 'Jan 2026 – Nov 2026',
       description:
-        'Coordinated student outreach, campus engagement, and global participation across a network of 250+ ambassadors in 40+ countries for IEEE YESIST12 2026.',
+        'Coordinated student outreach, campus engagement, and community participation for IEEE YESIST12 2026.',
       icon: <Briefcase size={18} />,
     },
     {

@@ -65,21 +65,21 @@ const Gallery = ({ onBackHome }) => {
     },
     {
       id: 'ieee-leadership',
-      title: 'IEEE YESIST12, JIT IEEE SB & SSIT Leadership',
+      title: 'JIT IEEE SB, SSIT & Community Leadership',
       category: 'Global & IEEE',
       date: 'Aug 2025 – Present',
       accent: 'sage',
       icon: Globe2,
       description:
-        'Serving as Vice-Chair (JIT IEEE SB & SSIT), Editor-in-Chief (Monthly Newsletter), and IEEE YESIST12 2026 Ambassador Co-Lead.',
+        'Serving as Vice-Chair (JIT IEEE SB & SSIT), Editor-in-Chief (Monthly Newsletter), and campus club coordinator.',
       details:
-        'Active technical leadership across IEEE and campus communities: Vice-Chair of JIT IEEE SSIT Student Chapter (Aug 2025 – Present), Vice-Chair of JIT IEEE Student Branch (Jan 2026 – Present), Editor-in-Chief of the JIT IEEE Monthly Newsletter Editorial Board (Oct 2025 – Present), and Ambassador Co-Lead for IEEE YESIST12 (Jan – Nov 2026).',
+        'Active technical and editorial leadership across IEEE and campus communities: Vice-Chair of JIT IEEE SSIT Student Chapter (Aug 2025 – Present), Vice-Chair of JIT IEEE Student Branch (Jan 2026 – Present), Editor-in-Chief of the JIT IEEE Monthly Newsletter Editorial Board (Oct 2025 – Present), plus IEEE YESIST12 Ambassador Co-Lead (Jan – Nov 2026).',
       highlights: [
-        'Coordinated student outreach and global engagement for IEEE YESIST12 2026 across 250+ ambassadors in 40+ countries.',
         'Co-leading technical sessions, student workshops, and IEEE SSIT community initiatives at JIT.',
-        'Leading editorial planning, content curation, and monthly newsletter publishing, alongside Linguabridge & Intel Unnati coordination.',
+        'Leading editorial planning, content curation, and monthly newsletter publishing for the IEEE student community.',
+        'Coordinating outreach for IEEE YESIST12 2026 alongside Linguabridge Club & Intel Unnati Lab activities.',
       ],
-      tags: ['IEEE YESIST12', 'JIT IEEE SB & SSIT', 'Editor-in-Chief', 'Linguabridge'],
+      tags: ['JIT IEEE SB & SSIT', 'Editor-in-Chief', 'IEEE YESIST12', 'Linguabridge'],
     },
     {
       id: 'scimit-25',
