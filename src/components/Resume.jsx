@@ -64,7 +64,7 @@ const Resume = ({ isOpen, onClose }) => {
 
           <h3 className="resume-section-title">Summary</h3>
           <p className="resume-summary-text">
-            Third-year B.E. CSE student (CGPA: 8.35/10) with internship experience in AI/ML, Computer Vision, IoT, and Web Development.
+            Third-year B.E. CSE student (CGPA: 8.32/10) with internship experience in AI/ML, Computer Vision, IoT, and Web Development.
             Currently a Student Intern at TANCAM supporting the AIVON × TANCAM initiative across software, integration, technical documentation, workflows, networking, and communications,
             following internships at MIT, USIM, and Jeppiaar Institute of Technology.
           </p>
@@ -76,7 +76,7 @@ const Resume = ({ isOpen, onClose }) => {
               <span className="resume-date">2024 – Jul 2028</span>
             </div>
             <div className="resume-item-header">
-              <span className="resume-role">B.E. Computer Science &amp; Engineering | CGPA: 8.35/10 (up to 5th Semester)</span>
+              <span className="resume-role">B.E. Computer Science &amp; Engineering | CGPA: 8.32/10 (up to 4th Semester)</span>
             </div>
           </div>
 
@@ -195,13 +195,13 @@ const Resume = ({ isOpen, onClose }) => {
 
           <h3 className="resume-section-title">Leadership &amp; Involvement</h3>
           <div className="resume-skills">
-            <div><strong>Vice-Chair:</strong> IEEE SB, IEEE SSIT Student Chapter, JIT | <strong>Ambassador Co-Lead:</strong> IEEE YESIST12 (2026)</div>
+            <div><strong>Vice-Chair:</strong> IEEE SB, IEEE SSIT Student Chapter, JIT | <strong>Ambassador Co-Lead:</strong> IEEE YESIST12 (2026) | <strong>Innovation Ambassador</strong> (Certified)</div>
             <div><strong>Editor-in-Chief:</strong> IEEE Monthly Newsletter Editorial Board | <strong>Student Coordinator:</strong> Intel Unnati Lab, Coding &amp; Linguabridge Clubs</div>
           </div>
 
           <h3 className="resume-section-title">Certifications &amp; Training</h3>
           <p className="resume-summary-text">
-            ISRO START (Space Science &amp; Tech, 19.5 hrs) | Ignite India Certified Practice Venture (Wadhwani, 42 hrs) | AWS Cloud Practitioner Essentials (AWS) | Introduction to Programming Using Python (Microsoft) | LangChain Document Retriever &amp; Newsletter AI Agent (Analytics Vidhya) | SMARTX BotCraft AI Assistant (IEEE) | N8N MasterClass | Intel Unnati AI/ML | Machine Learning (Internshala) | Python for Data Analytics (JIT) | SAWIT.AI Learnathon (HCL GUVI) | Power BI &amp; Encryption Basics
+            Innovation Ambassador Program Training (Certified) | ISRO START (Space Science &amp; Tech, 19.5 hrs) | Ignite India Certified Practice Venture (Wadhwani, 42 hrs) | AWS Cloud Practitioner Essentials (AWS) | Introduction to Programming Using Python (Microsoft) | LangChain Document Retriever &amp; Newsletter AI Agent (Analytics Vidhya) | SMARTX BotCraft AI Assistant (IEEE) | N8N MasterClass | Intel Unnati AI/ML | Machine Learning (Internshala) | Python for Data Analytics (JIT) | SAWIT.AI Learnathon (HCL GUVI) | Power BI &amp; Encryption Basics
           </p>
 
           <h3 className="resume-section-title">Languages</h3>

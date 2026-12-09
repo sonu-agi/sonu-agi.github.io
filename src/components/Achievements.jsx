@@ -63,6 +63,12 @@ const Achievements = () => {
         'Driving pitch decks, technical documentation, partner networking, communications, and workflow integration for the AIVON × TANCAM initiative.',
     },
     {
+      role: 'Innovation Ambassador — Campus Innovation',
+      org: 'Innovation Ambassador Program · Completed Training & Certified',
+      detail:
+        'Completed structured Innovation Ambassador training and certification supporting ideation, entrepreneurship, and campus innovation initiatives.',
+    },
+    {
       role: 'Student Coordinator — Campus Clubs & Labs',
       org: 'Linguabridge Club (Nov 2025 – Present) & Intel Unnati Lab (Sep 2024 – Jun 2025)',
       detail:
@@ -194,6 +200,12 @@ const Achievements = () => {
       category: 'Space, Hardware & Cyber',
     },
     {
+      title: 'Innovation Ambassador Program Training',
+      issuer: 'Innovation Ambassador Program',
+      date: 'Certified',
+      category: 'Leadership & Venture',
+    },
+    {
       title: 'Ignite India Certified Practice Venture (42 hrs)',
       issuer: 'Wadhwani Global Entrepreneur',
       date: 'Apr 2026',
@@ -281,7 +293,7 @@ const Achievements = () => {
           <div className="certifications-top-row">
             <div className="certifications-header">
               <BadgeCheck size={20} />
-              <h3>Certificate Vault (23 Highlighted from 35+ Earned)</h3>
+              <h3>Certificate Vault (24 Highlighted from 35+ Earned)</h3>
             </div>
             <div className="cert-filters" role="tablist" aria-label="Filter certificates">
               {certCategories.map((cat) => (

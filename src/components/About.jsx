@@ -73,7 +73,7 @@ const About = () => {
             <h3 className="education-school">Jeppiaar Institute of Technology</h3>
             <p className="education-degree">B.E. Computer Science &amp; Engineering (2024 – Jul 2028)</p>
             <div className="education-meta">
-              <span className="education-cgpa">CGPA: 8.35 / 10 (up to 5th Sem)</span>
+              <span className="education-cgpa">CGPA: 8.32 / 10 (up to 4th Sem)</span>
               <span>Tamil Nadu, India</span>
             </div>
           </div>
@@ -101,7 +101,7 @@ const About = () => {
           <div className="about-text">
             <p>
               Okay, skipping the stiff corporate bio — I&apos;m Sonal, a third-year CSE student at
-              JIT (holding an <strong>8.35/10 CGPA</strong> while running on sheer curiosity) who
+              JIT (holding an <strong>8.32/10 CGPA</strong> while running on sheer curiosity) who
               genuinely cannot stop turning random &ldquo;wait, what if we built this?&rdquo; thoughts
               into working <strong>AI/ML</strong>, <strong>Computer Vision</strong>,{' '}
               <strong>IoT</strong>, and <strong>Web</strong> builds.

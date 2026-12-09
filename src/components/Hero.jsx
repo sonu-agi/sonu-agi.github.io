@@ -7,7 +7,7 @@ const Hero = ({ onOpenResume, onOpenTerminal }) => {
   const revealRef = useScrollReveal();
 
   const highlights = [
-    { label: 'B.E. CSE CGPA', value: '8.35 / 10' },
+    { label: 'B.E. CSE CGPA', value: '8.32 / 10' },
     { label: 'Current Lab', value: 'TANCAM × AIVON' },
     { label: 'Innovation Awards', value: "TNWISE '26 & SCIMIT '25" },
     { label: 'Earned Credentials', value: '35+ Verified Certs' },
