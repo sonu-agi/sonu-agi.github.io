@@ -36,7 +36,8 @@ const COMMANDS = {
     '  [4] Basketball Drone Analytics — YOLO + OpenCV tracking (SCIMIT ’25 3rd Place)',
     '  [5] Mini-project-qr-sort — React/TS academic project hub & QR sharing (public on GitHub)',
     '  [6] LinkedIn Poster — React 19 + Gemini AI post creator & scheduler (public on GitHub)',
-    '  [7] Institutional Web Portals — Transport & campus info systems @ JIT',
+    '  [7] Visualized KNN Manipulator — Interactive RPG KNN playground (live on GitHub Pages)',
+    '  [8] Institutional Web Portals — Transport & campus info systems @ JIT',
   ],
   certs: [
     'Certificate Vault Highlights (35+ earned across Sem 1–5):',
@@ -48,9 +49,11 @@ const COMMANDS = {
     '  • AWS Cloud Practitioner Essentials, Microsoft Python, Intel AI/ML & n8n MasterClass',
   ],
   links: [
-    'GitHub   → https://github.com/sonu-agi',
-    'LinkedIn → https://www.linkedin.com/in/sonal-agnes',
-    'Email    → sonalagnes.s@gmail.com',
+    'GitHub     → https://github.com/sonu-agi',
+    'LinkedIn   → https://www.linkedin.com/in/sonal-agnes',
+    'LeetCode   → https://leetcode.com/u/Sonu_agi/',
+    'HackerRank → https://www.hackerrank.com/profile/sonal_oruganti',
+    'Email      → sonalagnes.s@gmail.com',
   ],
   'sudo hire-sonal': [
     '[sudo] verifying candidate credentials...',

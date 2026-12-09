@@ -6,10 +6,12 @@ import {
   Building2,
   QrCode,
   PenLine,
+  SlidersHorizontal,
   Globe,
   Github,
   Linkedin,
   ArrowUpRight,
+  ExternalLink,
   Award,
   X,
   CheckCircle2,
@@ -138,6 +140,23 @@ const Projects = () => {
       githubUrl: 'https://github.com/sonu-agi/linkedin-poster',
     },
     {
+      id: 'knn-manipulator',
+      title: 'Visualized KNN Manipulator – ML Playground',
+      category: 'AI & Vision',
+      badge: 'Live Demo • Interactive ML',
+      accent: 'sage',
+      icon: SlidersHorizontal,
+      summary:
+        'Interactive HTML5 Canvas playground built for ML beginners to manipulate data points, tune K (1–15), switch Euclidean vs. Manhattan distances, and inspect live K-Nearest Neighbors voting.',
+      tags: ['JavaScript', 'HTML5 Canvas', 'KNN', 'CSS'],
+      highlights: [
+        'Renders real-time decision boundary shading, Euclidean circles vs. Manhattan diamonds, and numbered neighbor lines.',
+        'Supports hover/pin query inspection, dragging or dropping Mage/Warrior/Archer points, and 4 built-in datasets including an Outlier Trap.',
+      ],
+      githubUrl: 'https://github.com/sonu-agi/K-Nearest-Neighbors',
+      demoUrl: 'https://sonu-agi.github.io/K-Nearest-Neighbors/',
+    },
+    {
       id: 'jit-portals',
       title: 'Institutional Web Applications & Portals',
       category: 'Web & Systems',
@@ -225,17 +244,32 @@ const Projects = () => {
                     <span>Case Study</span>
                     <ArrowUpRight size={16} />
                   </button>
-                  {project.githubUrl && (
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="project-github-link"
-                      aria-label={`View ${project.title} on GitHub`}
-                    >
-                      <Github size={18} />
-                    </a>
-                  )}
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                    {project.demoUrl && (
+                      <a
+                        href={project.demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="project-github-link"
+                        aria-label={`Open live demo for ${project.title}`}
+                        title="Live Demo"
+                      >
+                        <ExternalLink size={17} />
+                      </a>
+                    )}
+                    {project.githubUrl && (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="project-github-link"
+                        aria-label={`View ${project.title} on GitHub`}
+                        title="GitHub Repository"
+                      >
+                        <Github size={18} />
+                      </a>
+                    )}
+                  </div>
                 </div>
               </article>
             );
@@ -318,7 +352,18 @@ const Projects = () => {
               ))}
             </div>
 
-            <div className="project-modal-footer">
+            <div className="project-modal-footer" style={{ gap: '0.75rem', flexWrap: 'wrap' }}>
+              {selectedProject.demoUrl && (
+                <a
+                  href={selectedProject.demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary glass glass-hover"
+                >
+                  <ExternalLink size={17} />
+                  <span>Live Demo</span>
+                </a>
+              )}
               {selectedProject.githubUrl ? (
                 <a
                   href={selectedProject.githubUrl}

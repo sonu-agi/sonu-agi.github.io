@@ -151,7 +151,7 @@ const Contact = () => {
                 </div>
               </div>
 
-              <div className="social-links mt-8">
+              <div className="social-links mt-8" style={{ flexWrap: 'wrap' }}>
                 <a
                   href="https://www.linkedin.com/in/sonal-agnes"
                   target="_blank"
@@ -169,6 +169,22 @@ const Contact = () => {
                   aria-label="GitHub"
                 >
                   <Github size={20} />
+                </a>
+                <a
+                  href="https://leetcode.com/u/Sonu_agi/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-pill"
+                >
+                  LeetCode
+                </a>
+                <a
+                  href="https://www.hackerrank.com/profile/sonal_oruganti"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="social-pill"
+                >
+                  HackerRank
                 </a>
               </div>
             </div>
