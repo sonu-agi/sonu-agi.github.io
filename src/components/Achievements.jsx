@@ -82,36 +82,42 @@ const Achievements = () => {
       issuer: 'ISRO / IIRS Dehradun',
       date: 'Feb 2025',
       tag: 'Space & STEM',
+      note: '100% attendance because skipping an ISRO lecture felt mildly illegal.',
     },
     {
       title: 'Ignite India Certified Practice Venture (42 hrs)',
       issuer: 'Wadhwani Global Entrepreneur',
       date: 'Apr 2026',
       tag: 'Venture',
+      note: '42 hours of wrestling chaotic startup pitches into an actual business plan.',
     },
     {
       title: 'AWS Cloud Practitioner Essentials',
       issuer: 'Amazon Web Services (AWS)',
       date: '2025',
       tag: 'Cloud',
+      note: 'Learned cloud fundamentals so my apps stop surviving purely on localhost.',
     },
     {
       title: 'Innovation Ambassador Program Training',
       issuer: 'Innovation Ambassador Program',
       date: 'Certified',
       tag: 'Leadership',
+      note: 'Officially certified to hype slightly unhinged student ideas into prototypes.',
     },
     {
       title: 'IoT Intern Trainee Certification',
       issuer: 'Madras Institute of Technology (MIT)',
       date: 'Jun 2026',
       tag: 'Embedded & IoT',
+      note: 'Debugged enough jumper wires to respect hardware engineers forever.',
     },
     {
       title: 'Build a Document Retriever Search Engine with LangChain',
       issuer: 'Analytics Vidhya',
       date: 'Mar 2026',
       tag: 'AI & Agents',
+      note: 'Built a semantic retriever because Ctrl+F simply lacked drama.',
     },
   ];
 
@@ -160,10 +166,10 @@ const Achievements = () => {
     <section className="section achievements-section" id="achievements" ref={revealRef}>
       <div className="container relative z-10">
         <div className="text-center mb-12 animate-reveal">
-          <span className="section-eyebrow">Recognition, Leadership &amp; Credentials</span>
-          <h2 className="text-h2">Leadership, Marketing &amp; Achievements</h2>
+          <span className="section-eyebrow">Plot Twists, Honors &amp; Paper Trails</span>
+          <h2 className="text-h2">Leadership, Chaos &amp; Credentials</h2>
           <p className="text-subtitle max-w-2xl mx-auto">
-            Awards won, global campaigns and editorial boards led, and 35+ certificates earned across AI, Cloud, Space, and Entrepreneurship.
+            Proof that occasionally hyper-focusing on weird engineering ideas (while somehow collecting 35+ certificates along the way) actually pans out.
           </p>
         </div>
 
@@ -213,17 +219,17 @@ const Achievements = () => {
           <div className="certifications-top-row">
             <div className="certifications-header">
               <BadgeCheck size={20} />
-              <h3>Selected Certifications &amp; Credentials</h3>
+              <h3>Certifications — The Highlights Reel</h3>
             </div>
             <div className="cert-header-actions">
-              <span className="cert-summary-pill">6 Featured · 35+ Completed</span>
+              <span className="cert-summary-pill">6 Pinned · 35+ Surviving in OneDrive</span>
               <a
                 href="https://www.linkedin.com/in/sonal-agnes/details/certifications/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="cert-verify-link"
               >
-                <span>LinkedIn Credentials</span>
+                <span>LinkedIn Receipts</span>
                 <ExternalLink size={13} />
               </a>
             </div>
@@ -241,13 +247,14 @@ const Achievements = () => {
                 </div>
                 <div className="cert-vault-title">{cert.title}</div>
                 <div className="cert-vault-issuer">{cert.issuer}</div>
+                {cert.note && <div className="cert-vault-note">{cert.note}</div>}
               </div>
             ))}
           </div>
 
           <div className="cert-archive-footer">
             <span className="cert-archive-note">
-              Showing high-signal credentials · 18 specialized courses &amp; workshops archived below.
+              Kept the top 6 up front so your scroll finger survives · 18 more workshops live in the drawer.
             </span>
             <button
               type="button"
@@ -255,7 +262,7 @@ const Achievements = () => {
               onClick={() => setShowAllCerts((prev) => !prev)}
               aria-expanded={showAllCerts}
             >
-              <span>{showAllCerts ? 'Hide Complete Archive' : 'View Complete Archive (18)'}</span>
+              <span>{showAllCerts ? 'Tuck Archive Away' : 'Open the Rabbit-Hole Archive (18)'}</span>
               {showAllCerts ? <ChevronUp size={15} /> : <ChevronDown size={15} />}
             </button>
           </div>

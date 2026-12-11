@@ -27,7 +27,7 @@ const Hero = ({ onOpenResume, onOpenTerminal }) => {
         <div className="hero-badges-row">
           <div className="hero-badge glass animate-float delay-100">
             <Cpu size={16} />
-            <span>AI/ML • Computer Vision • AIoT</span>
+            <span>AI/ML • CV • AIoT (powered by 1 AM curiosity)</span>
           </div>
           <div className="hero-status-pill glass">
             <span className="status-dot"></span>
@@ -40,10 +40,11 @@ const Hero = ({ onOpenResume, onOpenTerminal }) => {
         </h1>
 
         <p className="hero-desc text-body">
-          Third-year B.E. Computer Science &amp; Engineering student building intelligent,
-          connected systems across <strong>Computer Vision</strong>, <strong>AIoT software &amp; integration</strong>,
-          and <strong>full-stack web</strong>. System Integrations Lead at <strong>AIVON SOLUTIONS</strong> and
-          Vice-Chair of <strong>JIT IEEE SB &amp; SSIT</strong>.
+          Third-year B.E. CSE student (<strong>8.32/10 CGPA</strong>) turning slightly chaotic
+          &ldquo;wait, what if we built this?&rdquo; ideas into working{' '}
+          <strong>Computer Vision</strong>, <strong>AIoT software &amp; integration</strong>, and{' '}
+          <strong>full-stack web</strong> systems — currently System Integrations Lead at{' '}
+          <strong>AIVON SOLUTIONS</strong> and Vice-Chair of <strong>JIT IEEE SB &amp; SSIT</strong>.
         </p>
 
         <div className="hero-actions">

@@ -78,10 +78,10 @@ const Experience = () => {
     <section className="section experience-section" id="experience" ref={revealRef}>
       <div className="container relative z-10">
         <div className="text-center mb-16 animate-reveal">
-          <span className="section-eyebrow">Career &amp; Internships</span>
+          <span className="section-eyebrow">The Plotline So Far</span>
           <h2 className="text-h2">Experience Timeline</h2>
           <p className="text-subtitle max-w-2xl mx-auto">
-            My journey across advanced manufacturing labs, AIoT startups, academic research, and international tech communities.
+            How &ldquo;let me try Python for a weekend&rdquo; snowballed into manufacturing labs, AIoT startups, international bootcamps, and leading student tech communities.
           </p>
         </div>
 

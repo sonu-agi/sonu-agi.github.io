@@ -98,11 +98,11 @@ const Contact = () => {
 
           <div className="contact-grid">
             <div className="contact-info">
-              <span className="section-eyebrow">Get In Touch</span>
-              <h2 className="text-h2">Let's Connect</h2>
+              <span className="section-eyebrow">Send a Signal</span>
+              <h2 className="text-h2">Let&apos;s Connect</h2>
               <p className="text-body mb-8">
-                Open to AI/ML, Computer Vision, AIoT engineering collaborations, internships,
-                and IEEE or startup initiatives. Let's build something impactful together.
+                Open to AI/ML, Computer Vision, AIoT internships, collaborative builds,
+                IEEE ideas, or mildly chaotic side-quests. Drop a note below (and yes, please tap the hCaptcha so spam bots leave me alone).
               </p>
 
               <div className="contact-links">

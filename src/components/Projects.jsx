@@ -233,10 +233,10 @@ const Projects = () => {
 
       <div className="container relative z-10">
         <div className="projects-header text-center animate-reveal">
-          <span className="section-eyebrow">Selected Works</span>
+          <span className="section-eyebrow">Things I Actually Built</span>
           <h2 className="text-h2">Projects &amp; Engineering Builds</h2>
           <p className="text-subtitle max-w-2xl mx-auto">
-            Flagship systems across Edge AI &amp; Computer Vision, AIoT wearables, civic analytics, and web platforms.
+            Flagship systems across Edge AI, Computer Vision, AIoT wearables, civic analytics, and web platforms — born from genuine curiosity and mildly chaotic engineering sprints.
           </p>
 
           <div className="project-filters" role="tablist" aria-label="Filter projects by category">

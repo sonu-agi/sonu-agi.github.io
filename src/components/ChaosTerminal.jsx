@@ -10,6 +10,7 @@ const COMMANDS = {
     '  projects         — what I actually built',
     '  certs            — highlights from 35+ certificates',
     '  demos            — live interactive playgrounds & flagship repos',
+    '  oops             — unfiltered clumsy engineering confessions',
     '  chaos            — roll a random real-life side quest',
     '  links            — GitHub, LinkedIn & email',
     '  sudo hire-sonal  — run recruiter eligibility check',
@@ -58,6 +59,13 @@ const COMMANDS = {
     '  • CivicIntel AI (FastAPI + Next.js) → https://github.com/sonu-agi/CivicIntel-AI',
     '  • LinkedIn Poster (React 19 + Gemini) → https://github.com/sonu-agi/linkedin-poster',
     '  • Mini-project-qr-sort → https://github.com/sonu-agi/Mini-project-qr-sort',
+  ],
+  oops: [
+    'Declassified Clumsy Builder Confessions:',
+    '  • Have 35+ certificates scattered across folders and still forget half of them.',
+    '  • Named local experiment folders "Trial", "New Website", and "Render" before inventing git discipline.',
+    '  • Built a KNN RPG playground at 1 AM because textbook explanations felt needlessly sleepy.',
+    '  • Regularly say "quick 5-minute fix" and resurface 3 hours later with a redesigned architecture.',
   ],
   links: [
     'GitHub     → https://github.com/sonu-agi',
@@ -155,7 +163,7 @@ const ChaosTerminal = ({ isOpen, onClose }) => {
     setInput('');
   };
 
-  const quickCommands = ['whoami', 'leadership', 'projects', 'demos', 'certs', 'chaos', 'sudo hire-sonal'];
+  const quickCommands = ['whoami', 'oops', 'leadership', 'projects', 'demos', 'certs', 'chaos', 'sudo hire-sonal'];
 
   return (
     <div
