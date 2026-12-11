@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { X, Printer } from 'lucide-react';
+import { X, Printer, Download } from 'lucide-react';
 import './Resume.css';
 
 const Resume = ({ isOpen, onClose }) => {
@@ -31,6 +31,15 @@ const Resume = ({ isOpen, onClose }) => {
 
       <div className="resume-modal-content" onClick={(e) => e.stopPropagation()}>
         <div className="resume-download-wrapper">
+          <a
+            href="./Sonal_Agnes_Resume.pdf"
+            download="Sonal_Agnes_S_Resume.pdf"
+            className="resume-download-btn primary"
+            aria-label="Download Resume PDF"
+          >
+            <Download size={16} />
+            <span>Download PDF</span>
+          </a>
           <button
             className="resume-download-btn"
             onClick={() => window.print()}

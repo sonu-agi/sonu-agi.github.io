@@ -61,7 +61,9 @@
 
 .resume-download-wrapper {
   display: flex;
+  flex-wrap: wrap;
   justify-content: flex-end;
+  gap: 0.65rem;
   padding: 1.15rem 2.25rem 0;
 }
 
@@ -69,8 +71,9 @@
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  background-color: #2c3035;
-  color: #ffffff;
+  background-color: #ffffff;
+  color: #2c3035;
+  border: 1px solid rgba(44, 48, 53, 0.16);
   padding: 0.5rem 1rem;
   border-radius: 9999px;
   font-size: 0.84rem;
@@ -79,8 +82,16 @@
   transition: all 0.2s ease;
 }
 
+.resume-download-btn.primary {
+  background-color: #2c3035;
+  color: #ffffff;
+  border-color: #2c3035;
+}
+
 .resume-download-btn:hover {
   background-color: #9c6a76;
+  color: #ffffff;
+  border-color: #9c6a76;
 }
 
 .resume-container {
