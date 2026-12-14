@@ -58,7 +58,7 @@ const COMMANDS = {
     '  • Neerva Vision (YOLOv11 + LSTM) → https://github.com/sonu-agi/Neerva-vision',
     '  • CivicIntel AI (FastAPI + Next.js) → https://github.com/sonu-agi/CivicIntel-AI',
     '  • LinkedIn Poster (React 19 + Gemini) → https://github.com/sonu-agi/linkedin-poster',
-    '  • Mini-project-qr-sort → https://github.com/sonu-agi/Mini-project-qr-sort',
+    '  • ProjectQR Showcase (Live Demo) → https://sonu-agi.github.io/Mini-project-qr-sort/',
   ],
   oops: [
     'Declassified Clumsy Builder Confessions:',

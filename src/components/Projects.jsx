@@ -159,7 +159,7 @@ const Projects = () => {
       id: 'mini-project-qr-sort',
       title: 'Mini-project-qr-sort – Project Hub & QR Sorter',
       category: 'Web & Systems',
-      badge: 'Public Repo • Open Source',
+      badge: 'Live Demo • Open Source',
       accent: 'blue',
       icon: QrCode,
       summary:
@@ -176,6 +176,7 @@ const Projects = () => {
         'Added Gemini-backed project idea generation and interactive chatbot support.',
       ],
       githubUrl: 'https://github.com/sonu-agi/Mini-project-qr-sort',
+      demoUrl: 'https://sonu-agi.github.io/Mini-project-qr-sort/',
     },
     {
       id: 'linkedin-poster',
